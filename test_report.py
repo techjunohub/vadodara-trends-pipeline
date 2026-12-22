@@ -11,7 +11,7 @@ NOW = datetime(2026, 12, 14, 12, 0, tzinfo=timezone.utc)
 ACCOUNTS = {"acct_" + c for c in ("FAST", "SLOW", "ONE", "HIDDEN", "OLD")} | {"ourvadodara"}
 GU = "  અલકાપુરીમાં નવું કાફે ☕ #vadodara\n"
 TOP_KEYS = {"schema_version", "source", "location", "generated_at", "last_saved_at", "period", "coverage", "categories",
-            "languages", "formats", "rising", "top_posts", "meta", "summary", "history"}
+            "languages", "formats", "rising", "top_posts", "posts", "meta", "summary", "history"}
 POST_KEYS = {"rank", "shortcode", "url", "account", "caption", "media_type", "niche", "language",
              "velocity_per_hr", "engagement", "likes", "comments", "snapshot_count", "posted_at"}
 
@@ -116,6 +116,19 @@ class ReportTest(unittest.TestCase):
         self.assertIn({"date": "2026-12-14", "niche": "travel", "posts": 2, "engagement": 11}, h["niche_days"])
         top = next(n for n in h["niche_top_posts"] if n["niche"] == "travel")["posts"]
         self.assertEqual([(p["url"], p["engagement"]) for p in top], [("https://www.instagram.com/p/A/", 11)])
+
+    def test_posts_lists_every_window_post_by_velocity_then_engagement(self):
+        rows = self.r["posts"]
+        self.assertEqual([r["url"].split("/")[-2] for r in rows], ["FAST", "SLOW", "ONE", "HIDDEN"])  # OLD is out of window
+        self.assertEqual([r["velocity_per_hr"] for r in rows][2:], [None, None])  # never zero
+        self.assertEqual([r["niche"] for r in rows], ["food", "fitness_health", "food", "untagged"])  # as in categories
+        self.assertEqual({c["name"]: c["posts"] for c in self.r["categories"]},
+                         dict(__import__("collections").Counter(r["niche"] for r in rows)))
+        self.assertEqual((rows[0]["likes"], rows[0]["comments"], rows[0]["engagement"], rows[0]["caption"]), (100, 20, 120, GU))
+        self.assertEqual(rows[3]["engagement"], None)
+        long = "a" * 1000
+        self.assertEqual(len(report.short(long)), report.CAPTION_MAX)
+        self.assertTrue(report.short(long).endswith("…"))
 
     def test_top_limit_and_written_file_round_trips(self):
         self.assertEqual(len(report.build(self.conn, top=1, now=NOW, accounts=ACCOUNTS)["top_posts"]), 1)

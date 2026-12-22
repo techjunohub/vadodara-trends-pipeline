@@ -9,6 +9,9 @@ Doc keys (TREND_OPTIONS.md "Report format") are kept as-is; extra keys are addit
 - change_pct, rising, summary need period-over-period comparison / an LLM narrative, not built yet:
   emitted as null / [] / null rather than invented.
 - top_posts = scored posts only, ranked by velocity. Unscored posts are counted in meta, never ranked.
+- posts = every post in the window, for the dashboard's per-niche list: niche named as in categories, velocity_per_hr null
+  until a post has two readings, sorted by velocity then likes + comments (unknown last). Captions are cut to CAPTION_MAX
+  characters to keep the file small; top_posts keeps them whole.
 - engagement_avg = mean likes+comments per post over the engagement_posts whose counts are both known (no follower rate:
   followers aren't collected). null when none are known.
 - history = posts by IST day posted, up to HISTORY_DAYS, never before every listed account was being collected: earlier
@@ -31,6 +34,7 @@ HISTORY_DAYS = 56
 NICHE_TOP = 5
 IST = timezone(timedelta(hours=5, minutes=30))
 DEFAULT_TOP = 20
+CAPTION_MAX = 280
 DEFAULT_OUT = os.path.join(os.path.dirname(db.DB_PATH), "report.json")
 LOCATIONS_YAML = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "locations.yaml")
 
@@ -51,6 +55,25 @@ def breakdown(posts, key):
     return [{"name": n, "posts": c, "engagement": eng[n], "change_pct": None,
              "engagement_avg": round(eng[n] / known[n], 1) if known[n] else None, "engagement_posts": known[n]}
             for n, c in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+
+
+def short(caption):
+    return caption if caption is None or len(caption) <= CAPTION_MAX else caption[:CAPTION_MAX - 1].rstrip() + "…"
+
+
+def window_posts(posts, scores):
+    """Every post in the window, with the fields its row needs. Fastest first, then most likes + comments."""
+    rows = []
+    for code, p in posts.items():
+        v = (scores.get(code) or {}).get("velocity")
+        rows.append({
+            "url": f"https://www.instagram.com/p/{code}/", "account": p["account"], "caption": short(p["caption"]),
+            "media_type": p["media_type"], "niche": p["niche"] or "untagged", "posted_at": p["posted_at"],
+            "likes": p["likes"], "comments": p["comments"], "engagement": p["engagement"],
+            "velocity_per_hr": None if v is None else round(v, 2)})
+    rows.sort(key=lambda r: (r["velocity_per_hr"] is None, -(r["velocity_per_hr"] or 0),
+                             r["engagement"] is None, -(r["engagement"] or 0), r["url"]))
+    return rows
 
 
 def ist_day(stamp):
@@ -167,6 +190,7 @@ def build(conn=None, top=DEFAULT_TOP, location="vadodara", now=None, accounts=No
         "history": history(conn, accounts, all_scores, now),
         "rising": [],
         "top_posts": top_posts,
+        "posts": window_posts(posts, scores),
         "meta": {
             "posts_total": len(posts),
             "posts_scored": len(scored),
