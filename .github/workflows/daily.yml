@@ -3,7 +3,12 @@ name: Daily poll
 on:
   schedule:
     - cron: '30 3 * * *' # 09:00 IST
-  workflow_dispatch: # manual run; daily_poll.sh still pays for at most one successful poll per IST day
+  workflow_dispatch: # manual run; daily_poll.sh still pays for at most one successful poll per IST day, unless forced
+    inputs:
+      force:
+        description: 'Poll even if one already succeeded today (pays again)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write # commit the database back to this repo
@@ -40,7 +45,8 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           PY: python
-        run: scripts/daily_poll.sh
+          FORCE: ${{ inputs.force }} # empty on scheduled runs
+        run: if [ "$FORCE" = true ]; then scripts/daily_poll.sh --force; else scripts/daily_poll.sh; fi
 
       # Runs even if the poll failed: a failed run is part of the history, and paid posts must be kept.
       # This repo is public and the dashboard reads data/report.json from it, so run errors are left out of the report.
