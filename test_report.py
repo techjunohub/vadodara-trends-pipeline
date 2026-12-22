@@ -122,6 +122,11 @@ class ReportTest(unittest.TestCase):
         self.assertEqual([r["url"].split("/")[-2] for r in rows], ["FAST", "SLOW", "ONE", "HIDDEN"])  # OLD is out of window
         self.assertEqual([r["velocity_per_hr"] for r in rows][2:], [None, None])  # never zero
         self.assertEqual([r["niche"] for r in rows], ["food", "fitness_health", "food", "untagged"])  # as in categories
+        self.assertEqual([r["language"] for r in rows], ["gujarati", "english", "gujarati", "untagged"])  # as in languages
+        self.assertEqual(rows[1]["hashtags"], [])  # none stored
+        self.conn.execute("UPDATE posts SET hashtags=? WHERE shortcode='FAST'", ('["#Vadodara", "#vadodara", "#food"]',))
+        fast = report.build(self.conn, top=10, now=NOW, accounts=ACCOUNTS)["posts"][0]
+        self.assertEqual(fast["hashtags"], ["#food", "#vadodara"])  # lowercased and unique, as in history.hashtags
         self.assertEqual({c["name"]: c["posts"] for c in self.r["categories"]},
                          dict(__import__("collections").Counter(r["niche"] for r in rows)))
         self.assertEqual((rows[0]["likes"], rows[0]["comments"], rows[0]["engagement"], rows[0]["caption"]), (100, 20, 120, GU))

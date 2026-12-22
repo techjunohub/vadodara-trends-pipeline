@@ -9,7 +9,8 @@ Doc keys (TREND_OPTIONS.md "Report format") are kept as-is; extra keys are addit
 - change_pct, rising, summary need period-over-period comparison / an LLM narrative, not built yet:
   emitted as null / [] / null rather than invented.
 - top_posts = scored posts only, ranked by velocity. Unscored posts are counted in meta, never ranked.
-- posts = every post in the window, for the dashboard's per-niche list: niche named as in categories, velocity_per_hr null
+- posts = every post in the window, for the dashboard's drill-downs: niche and language named as in categories and
+  languages, hashtags lowercased and unique as in history.hashtags, velocity_per_hr null
   until a post has two readings, sorted by velocity then likes + comments (unknown last). Captions are cut to CAPTION_MAX
   characters to keep the file small; top_posts keeps them whole.
 - engagement_avg = mean likes+comments per post over the engagement_posts whose counts are both known (no follower rate:
@@ -68,7 +69,8 @@ def window_posts(posts, scores):
         v = (scores.get(code) or {}).get("velocity")
         rows.append({
             "url": f"https://www.instagram.com/p/{code}/", "account": p["account"], "caption": short(p["caption"]),
-            "media_type": p["media_type"], "niche": p["niche"] or "untagged", "posted_at": p["posted_at"],
+            "media_type": p["media_type"], "niche": p["niche"] or "untagged", "language": p["language"] or "untagged",
+            "hashtags": sorted({t.lower() for t in json.loads(p["hashtags"] or "[]")}), "posted_at": p["posted_at"],
             "likes": p["likes"], "comments": p["comments"], "engagement": p["engagement"],
             "velocity_per_hr": None if v is None else round(v, 2)})
     rows.sort(key=lambda r: (r["velocity_per_hr"] is None, -(r["velocity_per_hr"] or 0),
@@ -147,7 +149,7 @@ def build(conn=None, top=DEFAULT_TOP, location="vadodara", now=None, accounts=No
     since = (now - timedelta(days=WINDOW_DAYS)).isoformat()
     accounts = list(accounts if accounts is not None else load_accounts(location))
     posts = {r["shortcode"]: dict(r) for r in conn.execute(
-        "SELECT p.shortcode, p.source, p.account, p.caption, p.media_type, p.posted_at, t.niche, t.language "
+        "SELECT p.shortcode, p.source, p.account, p.caption, p.hashtags, p.media_type, p.posted_at, t.niche, t.language "
         "FROM posts p LEFT JOIN tags t USING (shortcode) WHERE p.first_seen >= ? "
         f"AND p.account IN ({','.join('?' * len(accounts))})", (since, *accounts))}
     all_scores = {r["shortcode"]: r for r in scoring.ranked(conn)}
