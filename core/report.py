@@ -30,7 +30,7 @@ from core import db, scoring
 from sources.accounts_apify import load_accounts
 
 SCHEMA_VERSION = 1
-WINDOW_DAYS = 7
+WINDOW_DAYS = 3  # what the dashboard lists and breaks down; velocity still uses every stored reading
 HISTORY_DAYS = 56
 NICHE_TOP = 5
 IST = timezone(timedelta(hours=5, minutes=30))

@@ -135,6 +135,17 @@ class ReportTest(unittest.TestCase):
         self.assertEqual(len(report.short(long)), report.CAPTION_MAX)
         self.assertTrue(report.short(long).endswith("…"))
 
+    def test_window_is_three_days_and_older_posts_stay_in_the_database(self):
+        self.conn.execute("INSERT INTO posts (shortcode, source, account, first_seen) VALUES ('FOUR', 'location_feed', 'acct_FAST', ?)",
+                          (at(days=4),))
+        self.conn.executemany("INSERT INTO snapshots VALUES ('FOUR',?,?,?,NULL)", [(at(days=4), 0, 0), (at(days=3, hours=12), 50, 5)])
+        self.conn.commit()
+        r = report.build(self.conn, top=10, now=NOW, accounts=ACCOUNTS)
+        self.assertEqual((r["period"]["days"], r["period"]["from"]), (3, at(days=3)))
+        self.assertNotIn("FOUR", [p["url"].split("/")[-2] for p in r["posts"]])  # outside the window: not listed or counted
+        self.assertEqual(r["meta"]["posts_total"], 4)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM snapshots WHERE shortcode IN ('FOUR', 'OLD')").fetchone()[0], 4)  # nothing deleted
+
     def test_top_limit_and_written_file_round_trips(self):
         self.assertEqual(len(report.build(self.conn, top=1, now=NOW, accounts=ACCOUNTS)["top_posts"]), 1)
         path = report.write(self.r, os.path.join(self.dir, "out", "report.json"))

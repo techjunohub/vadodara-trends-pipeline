@@ -2,41 +2,17 @@
   "schema_version": 1,
   "source": "accounts_apify",
   "location": "Vadodara",
-  "generated_at": "2026-12-22T12:09:21.224801+00:00",
+  "generated_at": "2026-12-22T12:27:24.553700+00:00",
   "last_saved_at": "2026-12-22T10:16:30.756045+00:00",
   "period": {
-    "from": "2026-12-15T12:09:21.224801+00:00",
-    "to": "2026-12-22T12:09:21.224801+00:00",
-    "days": 7
+    "from": "2026-12-19T12:27:24.553700+00:00",
+    "to": "2026-12-22T12:27:24.553700+00:00",
+    "days": 3
   },
   "coverage": {
-    "posts": 234,
-    "requests": 32,
+    "posts": 59,
+    "requests": 9,
     "gaps": [
-      {
-        "command": "collect",
-        "started_at": "2026-12-16T06:49:07.668888+00:00"
-      },
-      {
-        "command": "collect",
-        "started_at": "2026-12-16T06:51:27.175735+00:00"
-      },
-      {
-        "command": "collect",
-        "started_at": "2026-12-16T09:48:25.679386+00:00"
-      },
-      {
-        "command": "collect",
-        "started_at": "2026-12-16T10:00:50.981371+00:00"
-      },
-      {
-        "command": "poll",
-        "started_at": "2026-12-18T06:42:34.895637+00:00"
-      },
-      {
-        "command": "poll",
-        "started_at": "2026-12-19T03:38:14.208172+00:00"
-      },
       {
         "command": "poll",
         "started_at": "2026-12-20T03:41:55.462805+00:00"
@@ -50,159 +26,135 @@
   "categories": [
     {
       "name": "local_news",
-      "posts": 65,
-      "engagement": 39211,
+      "posts": 25,
+      "engagement": 18881,
       "change_pct": null,
-      "engagement_avg": 612.7,
-      "engagement_posts": 64
+      "engagement_avg": 755.2,
+      "engagement_posts": 25
     },
     {
       "name": "events",
-      "posts": 34,
-      "engagement": 47175,
-      "change_pct": null,
-      "engagement_avg": 1387.5,
-      "engagement_posts": 34
-    },
-    {
-      "name": "food",
-      "posts": 33,
-      "engagement": 24627,
-      "change_pct": null,
-      "engagement_avg": 794.4,
-      "engagement_posts": 31
-    },
-    {
-      "name": "real_estate",
-      "posts": 31,
-      "engagement": 75778,
-      "change_pct": null,
-      "engagement_avg": 2806.6,
-      "engagement_posts": 27
-    },
-    {
-      "name": "other",
-      "posts": 28,
-      "engagement": 23096,
-      "change_pct": null,
-      "engagement_avg": 855.4,
-      "engagement_posts": 27
-    },
-    {
-      "name": "fitness_health",
-      "posts": 11,
-      "engagement": 2128,
-      "change_pct": null,
-      "engagement_avg": 193.5,
-      "engagement_posts": 11
-    },
-    {
-      "name": "shopping_retail",
-      "posts": 11,
-      "engagement": 7089,
-      "change_pct": null,
-      "engagement_avg": 644.5,
-      "engagement_posts": 11
-    },
-    {
-      "name": "fashion_beauty",
       "posts": 9,
-      "engagement": 1386,
+      "engagement": 6555,
       "change_pct": null,
-      "engagement_avg": 154.0,
+      "engagement_avg": 728.3,
       "engagement_posts": 9
     },
     {
-      "name": "business",
-      "posts": 4,
-      "engagement": 998,
+      "name": "other",
+      "posts": 9,
+      "engagement": 3860,
       "change_pct": null,
-      "engagement_avg": 249.5,
-      "engagement_posts": 4
+      "engagement_avg": 482.5,
+      "engagement_posts": 8
+    },
+    {
+      "name": "real_estate",
+      "posts": 7,
+      "engagement": 1203,
+      "change_pct": null,
+      "engagement_avg": 240.6,
+      "engagement_posts": 5
+    },
+    {
+      "name": "food",
+      "posts": 3,
+      "engagement": 918,
+      "change_pct": null,
+      "engagement_avg": 306.0,
+      "engagement_posts": 3
     },
     {
       "name": "education",
-      "posts": 4,
-      "engagement": 8250,
+      "posts": 2,
+      "engagement": 8001,
       "change_pct": null,
-      "engagement_avg": 2062.5,
-      "engagement_posts": 4
+      "engagement_avg": 4000.5,
+      "engagement_posts": 2
     },
     {
-      "name": "entertainment",
-      "posts": 2,
-      "engagement": 3199,
+      "name": "business",
+      "posts": 1,
+      "engagement": 341,
       "change_pct": null,
-      "engagement_avg": 1599.5,
-      "engagement_posts": 2
+      "engagement_avg": 341.0,
+      "engagement_posts": 1
+    },
+    {
+      "name": "fashion_beauty",
+      "posts": 1,
+      "engagement": 277,
+      "change_pct": null,
+      "engagement_avg": 277.0,
+      "engagement_posts": 1
+    },
+    {
+      "name": "shopping_retail",
+      "posts": 1,
+      "engagement": 488,
+      "change_pct": null,
+      "engagement_avg": 488.0,
+      "engagement_posts": 1
     },
     {
       "name": "tech",
-      "posts": 2,
-      "engagement": 834,
+      "posts": 1,
+      "engagement": 315,
       "change_pct": null,
-      "engagement_avg": 417.0,
-      "engagement_posts": 2
+      "engagement_avg": 315.0,
+      "engagement_posts": 1
     }
   ],
   "languages": [
     {
       "name": "english",
-      "posts": 136,
-      "engagement": 176425,
+      "posts": 27,
+      "engagement": 19996,
       "change_pct": null,
-      "engagement_avg": 1357.1,
-      "engagement_posts": 130
+      "engagement_avg": 799.8,
+      "engagement_posts": 25
     },
     {
       "name": "gujarati",
-      "posts": 67,
-      "engagement": 28764,
+      "posts": 22,
+      "engagement": 7720,
       "change_pct": null,
-      "engagement_avg": 442.5,
-      "engagement_posts": 65
+      "engagement_avg": 367.6,
+      "engagement_posts": 21
     },
     {
       "name": "mixed",
-      "posts": 30,
-      "engagement": 28419,
+      "posts": 10,
+      "engagement": 13123,
       "change_pct": null,
-      "engagement_avg": 947.3,
-      "engagement_posts": 30
-    },
-    {
-      "name": "other",
-      "posts": 1,
-      "engagement": 163,
-      "change_pct": null,
-      "engagement_avg": 163.0,
-      "engagement_posts": 1
+      "engagement_avg": 1312.3,
+      "engagement_posts": 10
     }
   ],
   "formats": [
     {
       "name": "reel",
-      "posts": 153,
-      "engagement": 193905,
+      "posts": 35,
+      "engagement": 31025,
       "change_pct": null,
-      "engagement_avg": 1319.1,
-      "engagement_posts": 147
+      "engagement_avg": 940.2,
+      "engagement_posts": 33
     },
     {
       "name": "photo",
-      "posts": 60,
-      "engagement": 28491,
+      "posts": 17,
+      "engagement": 7298,
       "change_pct": null,
-      "engagement_avg": 491.2,
-      "engagement_posts": 58
+      "engagement_avg": 456.1,
+      "engagement_posts": 16
     },
     {
       "name": "carousel",
-      "posts": 21,
-      "engagement": 11375,
+      "posts": 7,
+      "engagement": 2516,
       "change_pct": null,
-      "engagement_avg": 541.7,
-      "engagement_posts": 21
+      "engagement_avg": 359.4,
+      "engagement_posts": 7
     }
   ],
   "history": {
@@ -2593,70 +2545,6 @@
   "top_posts": [
     {
       "rank": 1,
-      "shortcode": "DhDWgVHIR4F",
-      "url": "https://www.instagram.com/p/DhDWgVHIR4F/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@kamlanagar._na._maharaja._ 🥹💗\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "velocity_per_hr": 1155.12,
-      "engagement": 8420,
-      "likes": 8404,
-      "comments": 16,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-17T14:05:08+00:00"
-    },
-    {
-      "rank": 2,
-      "shortcode": "DhH4ManCNvQ",
-      "url": "https://www.instagram.com/p/DhH4ManCNvQ/",
-      "account": "ourvadodara",
-      "caption": "વડોદરાવાસીઓ ધ્યાન આપજો!\n\nરવિવારે શહેરના 6 ફીડર વિસ્તારોમાં વીજ પુરવઠો બંધ રહેશે. ખાસ કરીને પૂર્વ વિસ્તારના રહીશો પોતાની સોસાયટીનું નામ ચેક કરી લે.\nતમારો વિસ્તાર તો નથી ને? સંપૂર્ણ યાદી માટે સ્વાઇપ કરો!",
-      "media_type": "carousel",
-      "niche": "other",
-      "language": "gujarati",
-      "velocity_per_hr": 986.16,
-      "engagement": 2599,
-      "likes": 2590,
-      "comments": 9,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T08:16:25+00:00"
-    },
-    {
-      "rank": 3,
-      "shortcode": "DhIBMvmAh7K",
-      "url": "https://www.instagram.com/p/DhIBMvmAh7K/",
-      "account": "ourvadodara",
-      "caption": "₹50,000 Bag Stolen Right Under the Nose!\n\nA daylight theft took place at a stationery shop opposite Shri K.V. School in Ranoli. One man allegedly fled with a bag containing ₹50,000, while his accomplice waited outside on a bike. Both escaped, and traders are urging police to trace them using CCTV footage.\n\nદુકાનદારની નજર ચૂકી, ચોરે હાથફેરો કર્યો!\n\nરણોલી ગામમાં શ્રી કે.વી. સ્કૂલ સામે આવેલી સ્ટેશનરીની દુકાનમાં ધોળા દિવસે ચોરીની ઘટના સામે આવી છે. વેપારીને આપવા રાખેલા આશરે ₹50 હજાર એક શખ્સ બેગ સાથે ઉઠાવી ગયો હતો, જ્યારે તેનો સાથી બાઈક પર બહાર રાહ જોતો હતો. બંને ફરાર થતાં વેપારીઓમાં ચિંતા ફેલાઈ છે. CCTVના આધારે પોલીસ તપાસની માંગ ઉઠી છે.",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "velocity_per_hr": 631.01,
-      "engagement": 263,
-      "likes": 263,
-      "comments": 0,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T09:35:49+00:00"
-    },
-    {
-      "rank": 4,
-      "shortcode": "DhH81prjeRB",
-      "url": "https://www.instagram.com/p/DhH81prjeRB/",
-      "account": "ourvadodara",
-      "caption": "What Happened at Sayaji Hospital? RMO Clarifies!\n\nA video showing family members carrying a patient into Vadodara's Sayaji Hospital went viral, bringing CCTV footage into focus. RMO Dr. Hitendra Chauhan stated that a stretcher was provided within two minutes, while a shortage of attendants caused the delay. The hospital has assured better precautions to prevent such incidents.\n\nવાયરલ વીડિયો બાદ સયાજી હોસ્પિટલનું સ્પષ્ટીકરણ!\n\nવડોદરાની સયાજી હોસ્પિટલમાં દર્દીને પરિવારજનો ઊંચકીને ઇમરજન્સી વોર્ડમાં લઈ જવાનો વીડિયો વાયરલ થયા બાદ CCTV ફૂટેજ સામે આવ્યા છે. RMO ડૉ. હિતેન્દ્ર ચૌહાણે શરૂઆતમાં દર્દીને પડેલી તકલીફ બદલ દિલગીરી વ્યક્ત કરી છે. તેમણે જણાવ્યું કે બે મિનિટમાં સ્ટ્રેચર પહોંચાડાયું હતું, જ્યારે સર્વન્ટની અછતને કારણે વિલંબ થયો હતો. ભવિષ્યમાં આવી સ્થિતિ ન સર્જાય તેની તકેદારી રાખવાની ખાતરી પણ આપી છે.",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "mixed",
-      "velocity_per_hr": 327.57,
-      "engagement": 545,
-      "likes": 541,
-      "comments": 4,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T08:58:07+00:00"
-    },
-    {
-      "rank": 5,
       "shortcode": "DhPIV5SoCV_",
       "url": "https://www.instagram.com/p/DhPIV5SoCV_/",
       "account": "vadodara_sanskari_nagari",
@@ -2672,7 +2560,7 @@
       "posted_at": "2026-12-22T03:55:34+00:00"
     },
     {
-      "rank": 6,
+      "rank": 2,
       "shortcode": "DhPX2H3JyMo",
       "url": "https://www.instagram.com/p/DhPX2H3JyMo/",
       "account": "vadodara_sanskari_nagari",
@@ -2688,23 +2576,7 @@
       "posted_at": "2026-12-22T06:08:34+00:00"
     },
     {
-      "rank": 7,
-      "shortcode": "Dg9NaKQu7yx",
-      "url": "https://www.instagram.com/p/Dg9NaKQu7yx/",
-      "account": "propertiesinourvadodara",
-      "caption": "Wife’s bestfriend 🤣\nAnanta Samara has everyone falling in love and apparently causing a little drama too😁\n\n#anantasamara #anantabusinesscorp #vadodara #gotri #patelprocessing 3bhk\n\nPR/GJ/VADODARA/VADODARA/Vadodara Municipal Corporation/MAA16803/050526/310331\n\n(Ananta Samara, Gotri, Vadodara, 3BHK Apartments, Special Launch Offer, Smart Homes, 30+ Amenities, Vadodara Real Estate, Explore, Instagram) kushalmistry",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "velocity_per_hr": 88.26,
-      "engagement": 66426,
-      "likes": 66185,
-      "comments": 241,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-15T04:50:05+00:00"
-    },
-    {
-      "rank": 8,
+      "rank": 3,
       "shortcode": "DhOCyy7px4U",
       "url": "https://www.instagram.com/p/DhOCyy7px4U/",
       "account": "vadodara_sanskari_nagari",
@@ -2720,7 +2592,7 @@
       "posted_at": "2026-12-21T17:45:35+00:00"
     },
     {
-      "rank": 9,
+      "rank": 4,
       "shortcode": "DhPDOLvKa1e",
       "url": "https://www.instagram.com/p/DhPDOLvKa1e/",
       "account": "ourvadodara",
@@ -2736,23 +2608,7 @@
       "posted_at": "2026-12-22T03:11:17+00:00"
     },
     {
-      "rank": 10,
-      "shortcode": "DhGBSZ6IXtU",
-      "url": "https://www.instagram.com/p/DhGBSZ6IXtU/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Ganapti Bappa Morya 🥹🌺🙌🏻\n@fulbaug_yuvak_mandal\n\nFollow @vadodara_chintamani_views\n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "velocity_per_hr": 51.72,
-      "engagement": 5932,
-      "likes": 3876,
-      "comments": 2056,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-18T14:58:37+00:00"
-    },
-    {
-      "rank": 11,
+      "rank": 5,
       "shortcode": "DhPBOMQpxzV",
       "url": "https://www.instagram.com/p/DhPBOMQpxzV/",
       "account": "vadodara_sanskari_nagari",
@@ -2768,39 +2624,7 @@
       "posted_at": "2026-12-22T02:52:37+00:00"
     },
     {
-      "rank": 12,
-      "shortcode": "DhCUG0NJeA0",
-      "url": "https://www.instagram.com/p/DhCUG0NJeA0/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "દાહોદ રેલવે વિભાગમાં માતાના અવસાન બાદ પુત્રને રહેમરાહે નોકરી અપાવવાના બદલામાં રૂ. 1 લાખની લાંચ લેતા સ્ટાફ વેલ્ફેર ઈન્સ્પેક્ટર રાકેશ દુર્ગાસીંગ ધાભાઇ ઝડપાઈ ગયા છે. \n\nઅગાઉ રૂ. 50 હજાર લીધા બાદ વધુ રૂ. 1 લાખની માગણી કરાતાં ફરિયાદીએ વડોદરા એસીબીનો સંપર્ક કર્યો હતો. એસીબીની ટીમે રેલવે ક્વાર્ટર્સમાં છટકું ગોઠવી રૂ. 1 લાખની લાંચ સ્વીકારતા તેમને રંગેહાથ પકડી પાડ્યા હતા અને આગળની કાર્યવાહી હાથ ધરી છે.\n\nદાહોદ #રેલવે #ACBGujarat #લાંચ #ભ્રષ્ટાચાર #વડોદરાACB\n\nદાહોદ રેલવે લાંચ કેસ, વેલ્ફેર ઈન્સ્પેક્ટર ઝડપાયા, રહેમરાહે નોકરી લાંચ, વડોદરા એસીબી ટ્રેપ, રાકેશ દુર્ગાસીંગ ધાભાઇ, દાહોદ રેલવે ક્વાર્ટર્સ લાંચ, ગુજરાત એસીબી સમાચાર",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "velocity_per_hr": 34.76,
-      "engagement": 679,
-      "likes": 677,
-      "comments": 2,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-17T04:26:35+00:00"
-    },
-    {
-      "rank": 13,
-      "shortcode": "DhHt4VYTktM",
-      "url": "https://www.instagram.com/p/DhHt4VYTktM/",
-      "account": "scroll.vadodara",
-      "caption": "✨ WAREHOUSE FOOTWEAR – VADODARA ✨\n\nVadodara, get ready for the wedding season with footwear that brings together style, comfort and quality! ❤️\n\nLooking for the perfect footwear to match your traditional outfits, wedding looks or everyday style? Explore an amazing collection for both men and women at Warehouse Footwear.\n\nFrom elegant ethnic footwear to trendy everyday styles, discover something for every occasion, all under one roof.\n\n📍 Visit Us:\nGF-5, Vidhi Platinum, BPC Road, Anand Nagar, Alkapuri, Vadodara, Gujarat – 390020.\n\n📞 Contact: +91 9974409008\n\nMake Warehouse Footwear your go-to destination for festive and wedding shopping in Vadodara. Visit us today! ❤️",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "velocity_per_hr": 34.48,
-      "engagement": 173,
-      "likes": 173,
-      "comments": 0,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T06:49:19+00:00"
-    },
-    {
-      "rank": 14,
+      "rank": 6,
       "shortcode": "DhNdl7yAz7o",
       "url": "https://www.instagram.com/p/DhNdl7yAz7o/",
       "account": "1331_thirteenthirtyone",
@@ -2816,39 +2640,7 @@
       "posted_at": "2026-12-21T12:21:22+00:00"
     },
     {
-      "rank": 15,
-      "shortcode": "DhHeBR8IKQj",
-      "url": "https://www.instagram.com/p/DhHeBR8IKQj/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "રાજકોટ પોલીસે શંકાસ્પદ બ્રેઝા કારમાંથી 408 બોટલ વિદેશી દારૂ ઝડપી એક આરોપીની ધરપકડ કરી છે. \n\nકારના ચારેય દરવાજાના ગુપ્ત ખાનામાં છુપાવેલો દારૂ અને વાહન મળી કુલ ₹6,39,008 નો મુદ્દામાલ જપ્ત કરી પ્રોહિબિશન એક્ટ હેઠળ વધુ તપાસ હાથ ધરાઈ છે.\n\n#Rajkot #Gujarat #RajkotPolice #LiquorSeizure",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "velocity_per_hr": 27.58,
-      "engagement": 423,
-      "likes": 423,
-      "comments": 0,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T04:29:16+00:00"
-    },
-    {
-      "rank": 16,
-      "shortcode": "DhIBHO_Sxm5",
-      "url": "https://www.instagram.com/p/DhIBHO_Sxm5/",
-      "account": "vadodara_click",
-      "caption": "વડોદરાના ઈલોરાપાર્કમાં કલ્પતરુ ત્રણ રસ્તા પાસે પૂરઝડપે આવતી Creta કાર નાસ્તાની લારી સાથે અથડાઈ હતી. અકસ્માતમાં લારીને નુકસાન થયું હતું, જોકે સદનસીબે કોઈ જાનહાનિ થઈ નથી.\n\nગોરવા પોલીસે CCTV અને હ્યુમન સોર્સની મદદથી ભાયલીના 23 વર્ષીય શ્રીરાજસિંહ સોલંકીને ઝડપી પાડ્યો. દારૂ પીને વાહન ચલાવવાના આરોપસર પ્રોહિબિશન એક્ટ અને મોટર વ્હીકલ એક્ટ હેઠળ કાર્યવાહી કરાઈ. પોલીસ સ્ટેશનમાં કારચાલકે કાન પકડી માફી પણ માંગી.\n\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujarat #gorwa",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "velocity_per_hr": 27.58,
-      "engagement": 12,
-      "likes": 12,
-      "comments": 0,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T09:34:51+00:00"
-    },
-    {
-      "rank": 17,
+      "rank": 7,
       "shortcode": "DhNvB3coUBq",
       "url": "https://www.instagram.com/p/DhNvB3coUBq/",
       "account": "scroll.vadodara",
@@ -2864,117 +2656,215 @@
       "posted_at": "2026-12-21T14:54:32+00:00"
     },
     {
-      "rank": 18,
-      "shortcode": "DhAyD_JozeN",
-      "url": "https://www.instagram.com/p/DhAyD_JozeN/",
+      "rank": 8,
+      "shortcode": "DhKtOhYAke3",
+      "url": "https://www.instagram.com/p/DhKtOhYAke3/",
+      "account": "1331_thirteenthirtyone",
+      "caption": "Day-2 of Best nights in Vadodara 🤌🏻 \n\nWeekend Escape 3.0\n📍 1331 Social, Sevasi\n\n🎟️ Entry Ticket Pricing (20th DEC)\n\n• Friends of 1331 Cardholders: ₹100\n• Online (Sort My Scene): ₹150\n• Walk-in: ₹200\n\n🚫 No stag entry, online or offline.\nManagement reserves the right of admission.\n#weekendescape3 #1331social #vadodara #sufinight #winter",
+      "media_type": "reel",
+      "niche": "education",
+      "language": "english",
+      "velocity_per_hr": 17.03,
+      "engagement": 7353,
+      "likes": 7339,
+      "comments": 14,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-20T10:39:45+00:00"
+    },
+    {
+      "rank": 9,
+      "shortcode": "DhMuvVNB7Xs",
+      "url": "https://www.instagram.com/p/DhMuvVNB7Xs/",
+      "account": "courtyardgroupbaroda",
+      "caption": "Basic expectations? Nah, we don’t settle for basic. 😉✨\nWhen buying a 3 BHK, why stop at just enough when you can get उम्मीद से ज़्यादा at Courtyard Platinum.\n.\n.\n.\n🏡 Extra-large 3 BHK apartments\n📍 Bhayli TP-3, Vadodara\nBook your site visit today!\n📞 95589 51518 | 97372 51518\n.\n.\n.\n#courtyardplatinum #vadodararealestate #courtyardgroup #luxuriouslifestyle #courtyardgroupvadodara",
+      "media_type": "reel",
+      "niche": "real_estate",
+      "language": "english",
+      "velocity_per_hr": 11.42,
+      "engagement": 831,
+      "likes": 823,
+      "comments": 8,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-21T05:30:04+00:00"
+    },
+    {
+      "rank": 10,
+      "shortcode": "DhNjj9dKI8D",
+      "url": "https://www.instagram.com/p/DhNjj9dKI8D/",
+      "account": "scroll.vadodara",
+      "caption": "🎄 This Christmas, the fun comes in DOUBLES! 🎁\n\nPay once, play TWICE at Bounce Up Vadodara this 25th December! 🤩\n\n🎮 Double the games\n🤸 Double the trampoline fun\n⚽ Double the reasons to make plans\n\nGrab your squad, bring your Christmas spirit and get ready to bounce, race, kick and play all over again. 🚀✨\n\n📍 2nd Floor, Taksh Galaxy Mall, beside L&T Knowledge City, NH8, Waghodia Road, Vadodara, Gujarat 390019\n\n📅 25th December only. Don't miss it!\n\n#BounceUp #BounceUpVadodara #ElevateYourFun #Vadodara #ChristmasInVadodara",
+      "media_type": "reel",
+      "niche": "shopping_retail",
+      "language": "english",
+      "velocity_per_hr": 10.31,
+      "engagement": 488,
+      "likes": 488,
+      "comments": 0,
+      "snapshot_count": 2,
+      "posted_at": "2026-12-21T13:12:21+00:00"
+    },
+    {
+      "rank": 11,
+      "shortcode": "DhNSy3dKiSZ",
+      "url": "https://www.instagram.com/p/DhNSy3dKiSZ/",
+      "account": "scroll.vadodara",
+      "caption": "VADODARA! Wedding Outfits at 1/10% Cost?! This wedding season, don't buy expensive wedding outfits that you will never repeat. Rent smart from Khwaish! \n\n✅ Lehengas\n✅ Chaniya Choli\n✅ Western Gown\n✅ Indo-Westers & more!\n\n📍209-10 Sahyog Space, Nr Pancham Pushp Villa, New Alkapuri, Gotri, Vadodara\n✉️ : DM / Whatsapp on 8849356796 to RENT or BUY Bridal & Sider Wear.\n\n#BridalWear #WeddingWear #Lehenga #Wedding #BridalFashion BridalLehenga WeddingElegance\n\n[ bridal wear on rent , bridal on rent , bridal lehenga , lehenga on rent , luxury rentals , luxury fashion , wedding wear ]",
+      "media_type": "reel",
+      "niche": "fashion_beauty",
+      "language": "english",
+      "velocity_per_hr": 9.38,
+      "engagement": 277,
+      "likes": 275,
+      "comments": 2,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-21T10:45:42+00:00"
+    },
+    {
+      "rank": 12,
+      "shortcode": "DhNqoTEIMWy",
+      "url": "https://www.instagram.com/p/DhNqoTEIMWy/",
       "account": "vadodara_chintamani_views",
-      "caption": "@kailashdham_cha_vighnaharta 🥹🥰🧿\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
+      "caption": "@navyuvan_mitra_mandal_ranavas 🥹🙌🏻👑\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
       "media_type": "photo",
       "niche": "events",
       "language": "english",
-      "velocity_per_hr": 19.53,
-      "engagement": 295,
-      "likes": 294,
-      "comments": 1,
+      "velocity_per_hr": 8.8,
+      "engagement": 125,
+      "likes": 123,
+      "comments": 2,
       "snapshot_count": 2,
-      "posted_at": "2026-12-16T14:08:13+00:00"
+      "posted_at": "2026-12-21T14:13:24+00:00"
+    },
+    {
+      "rank": 13,
+      "shortcode": "DhNjk6sSs5v",
+      "url": "https://www.instagram.com/p/DhNjk6sSs5v/",
+      "account": "vadodara_click",
+      "caption": "વડોદરાના માંડવી વિસ્તારમાં આવેલા સી.કે. જ્વેલર્સ અને ગુલાબચંદ જ્વેલર્સને ફરી સીલ મારવામાં આવતાં વિવાદ વકર્યો છે. મહિલા કાઉન્સિલર દિપીકાબેન પટણી અને અંકિતાબેન સોનીએ સીલ ખોલાવવા ચેરમેન અને મેયરને રજૂઆત કરી. અંકિતાબેન સોનીએ ચોક્કસ ધર્મને નિશાન બનાવવાનો આક્ષેપ કર્યો છે. બીજી તરફ, TDOના જણાવ્યા મુજબ ફરિયાદો મળતાં સીલ મારવાની કાર્યવાહી કરાઈ હતી. હવે ટાઉન પ્લાનિંગ વિભાગ પાસેથી વિગતો મેળવી તપાસ કરાશે.\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujarat #mandvi",
+      "media_type": "reel",
+      "niche": "local_news",
+      "language": "gujarati",
+      "velocity_per_hr": 7.89,
+      "engagement": 355,
+      "likes": 351,
+      "comments": 4,
+      "snapshot_count": 2,
+      "posted_at": "2026-12-21T13:12:16+00:00"
+    },
+    {
+      "rank": 14,
+      "shortcode": "DhN2y-FS_i-",
+      "url": "https://www.instagram.com/p/DhN2y-FS_i-/",
+      "account": "vadodara_click",
+      "caption": "વડોદરા શહેરમાં ચાઇનીઝ દોરાની ફીરકીઓ ઘૂસાડવાના પ્રયાસમાં છાણી પોલીસે પદમલા ગામના પૃથ્વી જાદવની ધરપકડ કરી છે. પેટ્રોલિંગ દરમિયાન આરોપી પાસેથી ચાઇનીઝ દોરાની 45 ફીરકીઓ મળી આવી હતી.\n\nછાણી પોલીસે ગુનો નોંધી વધુ કાયદેસરની કાર્યવાહી હાથ ધરી છે.\n\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujarat #channi",
+      "media_type": "photo",
+      "niche": "local_news",
+      "language": "gujarati",
+      "velocity_per_hr": 6.07,
+      "engagement": 142,
+      "likes": 142,
+      "comments": 0,
+      "snapshot_count": 2,
+      "posted_at": "2026-12-21T15:59:44+00:00"
+    },
+    {
+      "rank": 15,
+      "shortcode": "DhISSegoOSF",
+      "url": "https://www.instagram.com/p/DhISSegoOSF/",
+      "account": "1331_thirteenthirtyone",
+      "caption": "Your kind of weekend in Vadodara✨🎄❤️‍🔥\n\nSufi Night Tonight🎼\n\n📍1331 Social, Sevasi\n\n[ flea, 1331, Social, jamming ]\n\n#weekendescape3 #1331social #vadodara #music #winter",
+      "media_type": "reel",
+      "niche": "events",
+      "language": "english",
+      "velocity_per_hr": 5.65,
+      "engagement": 3474,
+      "likes": 3462,
+      "comments": 12,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-19T12:06:26+00:00"
+    },
+    {
+      "rank": 16,
+      "shortcode": "DhLMta9oBb5",
+      "url": "https://www.instagram.com/p/DhLMta9oBb5/",
+      "account": "vadodara_chintamani_views",
+      "caption": "Who Santa !!? 〽️💗🙌🏻\nWe have our Maharaja 👑🥹🚩 \n@i.l.i_group \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
+      "media_type": "reel",
+      "niche": "events",
+      "language": "english",
+      "velocity_per_hr": 2.95,
+      "engagement": 125,
+      "likes": 123,
+      "comments": 2,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-20T15:14:11+00:00"
+    },
+    {
+      "rank": 17,
+      "shortcode": "DhK5Wz8qeWa",
+      "url": "https://www.instagram.com/p/DhK5Wz8qeWa/",
+      "account": "foodiesinourvadodara",
+      "caption": "Vadodara, your next favourite foodie destination is HERE! 😍🔥\n\nSevasi just got a gorgeous upgrade with Café MAYA × Chef Michael!\n\nFrom cheesy pizzas, loaded burgers and delicious sandwiches to tacos, sushi, dim sum, bao, quesadillas, freshly baked delights and refreshing beverages — experience global vegetarian flavours under one roof!\n\nA thoughtfully curated menu by Chef Michael, stunning interiors, aesthetic corners, warm hospitality and unforgettable vibes make Café MAYA more than just a café. 💚\n\n🎉 Grand Opening: 20th December 2026\n🚪 Open for everyone from 21st December 2026\n\n📍 Café MAYA, 3rd Floor, Broadway Signature, Canal Road, Sevasi, Vadodara.\n\nTag your foodie gang, share this reel with your favourite people and make your next café plan at MAYA!\n\nFollow @thecafemaya\n\nCome for the food. Stay for the vibe. Make your day gorgeous! ✨\n\n#ourvadodara #vadodarafoodies #cafemaya #chefmichael #newcafeinvadodara\n\n(Vadodara, Baroda Foodies, New Cafe in Vadodara, Sevasi Cafe, Cafe Maya, Chef Michael, Pure Vegetarian Cafe, Global Cuisine, Aesthetic Cafe, Cafe Hopping, Bakery, Trending Food Reels, Explore Vadodara, Vadodara Food Bloggers, Weekend Hangout)",
+      "media_type": "reel",
+      "niche": "food",
+      "language": "english",
+      "velocity_per_hr": 1.52,
+      "engagement": 556,
+      "likes": 552,
+      "comments": 4,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-20T12:29:59+00:00"
+    },
+    {
+      "rank": 18,
+      "shortcode": "DhLdnMAhb4I",
+      "url": "https://www.instagram.com/p/DhLdnMAhb4I/",
+      "account": "gazracafe",
+      "caption": "Raga. Poetry. Longing.\nShivani Kallianpur, a voice shaped by the Hindustani tradition, in one unforgettable evening of thumri. \n\n Shivani Kallianpur | Hindustani classical vocalist, senior disciple of Vidushi Ashwini Bhide Deshpande, Doordarshan ‘A’ Grade artist\n📅 26 December | 🕖 7 PM to 8:30 PM\n🎟️ ₹1,500 per person\n🍽️ Followed by snacks\n📩 DM to reserve your seat \n📞 +91 99743 85156",
+      "media_type": "reel",
+      "niche": "food",
+      "language": "english",
+      "velocity_per_hr": 1.43,
+      "engagement": 309,
+      "likes": 305,
+      "comments": 4,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-20T17:46:49+00:00"
     },
     {
       "rank": 19,
-      "shortcode": "DhHRHOKp4aD",
-      "url": "https://www.instagram.com/p/DhHRHOKp4aD/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરા જિલ્લાના પાદરા તાલુકાના મુવાલ ગામે શુક્રવારે સાંજે હાઈવે પર આવેલી ‘રાધે જ્વેલર્સ’ દુકાન બંધ કરી રહેલા માલિક પર 6થી 7 બુકાનીધારી લૂંટારુઓએ અચાનક હુ*લો કર્યો હતો. \n\nમાલિકે રોકડ અને ઘરેણાં ભરેલી બેગ ફૂટપાથ પર મૂકી કે તરત જ લૂંટારુઓએ દંડા વડે હુમલો કરી દીધો હતો અને ડર ફેલાવવા ફા*રિંગ પણ કર્યું હતું.\n\nટોળકી ₹8 લાખ રોકડા અને ચાંદીના ઘરેણાં ભરેલી બેગ લઈને ફરાર થઈ ગઈ છે. \n\nસમગ્ર ઘટના CCTV કેમેરામાં કેદ થઈ છે, જેના આધારે પાદરા પોલીસે અલગ-અલગ ટીમો બનાવીને લૂંટારુઓને ઝડપી પાડવાની તપાસ શરૂ કરી છે.\n\n#Padra #Muval #Vadodara #PadraNews #VadodaraNews\n\nPadra robbery news, Muval village robbery, Radhe Jewellers Padra, પાદરા લૂંટ, મુવાલ ગામે લૂંટ, રાધે જ્વેલર્સ લૂંટ",
+      "shortcode": "DhN8dxuI3U4",
+      "url": "https://www.instagram.com/p/DhN8dxuI3U4/",
+      "account": "vadodara_chintamani_views",
+      "caption": "Last Sankasthi Chaturthi 🙌🏻🧿❤️....\n26th December 2k26\n\nFollow @vadodara_chintamani_views\n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya,Angaraki Chaturthi, Sankasthi Chaturthi, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganpati Bappa, devotion, celebration, Indian culture, Hindu festival, Bappa Morya]",
       "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "velocity_per_hr": 17.24,
-      "engagement": 842,
-      "likes": 840,
-      "comments": 2,
+      "niche": "events",
+      "language": "english",
+      "velocity_per_hr": 1.21,
+      "engagement": 91,
+      "likes": 88,
+      "comments": 3,
       "snapshot_count": 2,
-      "posted_at": "2026-12-19T02:38:07+00:00"
+      "posted_at": "2026-12-21T16:50:01+00:00"
     },
     {
       "rank": 20,
-      "shortcode": "DhHq6bhzPXj",
-      "url": "https://www.instagram.com/p/DhHq6bhzPXj/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "☎️ 9375762876 💁 સેલ 28 ડિસેમ્બર સુધી \n📍એરપોર્ટ ગુરુદ્વારાની સામે, મિલન પાર્ટી હોલ, વડોદરા",
+      "shortcode": "DhKKCXEB7T6",
+      "url": "https://www.instagram.com/p/DhKKCXEB7T6/",
+      "account": "courtyardgroupbaroda",
+      "caption": "Upgrade toh sabko chahiye - par asli flex woh hai jo roz mehsoos ho. 😉🔑\n.\n.\n.\n👑 Tiara by Courtyard\n🏠: 3 & 4 BHK residences\n📍: Bhayli TP-2\n📞: +91 73831 51518\n.\n.\n.\n#tiarabycourtyard #courtyardgroup #vadodararealestate #luxuriouslifestyle #vadodara",
       "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "gujarati",
-      "velocity_per_hr": 17.24,
-      "engagement": 253,
-      "likes": 253,
-      "comments": 0,
-      "snapshot_count": 2,
-      "posted_at": "2026-12-19T06:22:50+00:00"
+      "niche": "real_estate",
+      "language": "english",
+      "velocity_per_hr": 0.87,
+      "engagement": 299,
+      "likes": 296,
+      "comments": 3,
+      "snapshot_count": 3,
+      "posted_at": "2026-12-20T05:30:04+00:00"
     }
   ],
   "posts": [
-    {
-      "url": "https://www.instagram.com/p/DhDWgVHIR4F/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@kamlanagar._na._maharaja._ 🥹💗\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vi…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-17T14:05:08+00:00",
-      "likes": 8404,
-      "comments": 16,
-      "engagement": 8420,
-      "velocity_per_hr": 1155.12
-    },
-    {
-      "url": "https://www.instagram.com/p/DhH4ManCNvQ/",
-      "account": "ourvadodara",
-      "caption": "વડોદરાવાસીઓ ધ્યાન આપજો!\n\nરવિવારે શહેરના 6 ફીડર વિસ્તારોમાં વીજ પુરવઠો બંધ રહેશે. ખાસ કરીને પૂર્વ વિસ્તારના રહીશો પોતાની સોસાયટીનું નામ ચેક કરી લે.\nતમારો વિસ્તાર તો નથી ને? સંપૂર્ણ યાદી માટે સ્વાઇપ કરો!",
-      "media_type": "carousel",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-19T08:16:25+00:00",
-      "likes": 2590,
-      "comments": 9,
-      "engagement": 2599,
-      "velocity_per_hr": 986.16
-    },
-    {
-      "url": "https://www.instagram.com/p/DhIBMvmAh7K/",
-      "account": "ourvadodara",
-      "caption": "₹50,000 Bag Stolen Right Under the Nose!\n\nA daylight theft took place at a stationery shop opposite Shri K.V. School in Ranoli. One man allegedly fled with a bag containing ₹50,000, while his accomplice waited outside on a bike. Both escaped, and traders are urging police to tra…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-19T09:35:49+00:00",
-      "likes": 263,
-      "comments": 0,
-      "engagement": 263,
-      "velocity_per_hr": 631.01
-    },
-    {
-      "url": "https://www.instagram.com/p/DhH81prjeRB/",
-      "account": "ourvadodara",
-      "caption": "What Happened at Sayaji Hospital? RMO Clarifies!\n\nA video showing family members carrying a patient into Vadodara's Sayaji Hospital went viral, bringing CCTV footage into focus. RMO Dr. Hitendra Chauhan stated that a stretcher was provided within two minutes, while a shortage of…",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-19T08:58:07+00:00",
-      "likes": 541,
-      "comments": 4,
-      "engagement": 545,
-      "velocity_per_hr": 327.57
-    },
     {
       "url": "https://www.instagram.com/p/DhPIV5SoCV_/",
       "account": "vadodara_sanskari_nagari",
@@ -3015,26 +2905,6 @@
       "velocity_per_hr": 149.53
     },
     {
-      "url": "https://www.instagram.com/p/Dg9NaKQu7yx/",
-      "account": "propertiesinourvadodara",
-      "caption": "Wife’s bestfriend 🤣\nAnanta Samara has everyone falling in love and apparently causing a little drama too😁\n\n#anantasamara #anantabusinesscorp #vadodara #gotri #patelprocessing 3bhk\n\nPR/GJ/VADODARA/VADODARA/Vadodara Municipal Corporation/MAA16803/050526/310331\n\n(Ananta Samara, Got…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#anantasamara",
-        "#gotri",
-        "#patelprocessing",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-15T04:50:05+00:00",
-      "likes": 66185,
-      "comments": 241,
-      "engagement": 66426,
-      "velocity_per_hr": 88.26
-    },
-    {
       "url": "https://www.instagram.com/p/DhOCyy7px4U/",
       "account": "vadodara_sanskari_nagari",
       "caption": "વડોદરાથી ગુમ થયેલો ૧૩ વર્ષનો કિશોર સહીસલામત મળ્યો\n\n#Vadodara #Baroda #MissingChild #VadodaraNews\n\nMissing boy in Vadodara, Jal Nimitbhai Patel missing, 13 year old boy missing Vadodara, Dream Garden Society Vadodara missing",
@@ -3068,26 +2938,6 @@
       "velocity_per_hr": 57.02
     },
     {
-      "url": "https://www.instagram.com/p/DhGBSZ6IXtU/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Ganapti Bappa Morya 🥹🌺🙌🏻\n@fulbaug_yuvak_mandal\n\nFollow @vadodara_chintamani_views\n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vado…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-18T14:58:37+00:00",
-      "likes": 3876,
-      "comments": 2056,
-      "engagement": 5932,
-      "velocity_per_hr": 51.72
-    },
-    {
       "url": "https://www.instagram.com/p/DhPBOMQpxzV/",
       "account": "vadodara_sanskari_nagari",
       "caption": "વડોદરાના ચકલી સર્કલ વિસ્તારમાં આવેલા સલૂનમાં ઘૂસીને મારામારી કરવાના આરોપ હેઠળ ‘સ્ટાયલોરિયા’ સલૂનની સંચાલિકા રશ્મિ કુન્દ્રા સામે મોટો વિવાદ ઊભો થયો છે. \n\nફરિયાદી નીલમ દ્વિવેદી અગાઉ રશ્મિના સલૂનમાં કામ કરતી હતી અને નોકરી છોડીને પોતાનું અલગ સલૂન શરૂ કર્યા બાદ ધંધાકીય અદાવતમાંથી રશ્…",
@@ -3105,40 +2955,6 @@
       "comments": 3,
       "engagement": 769,
       "velocity_per_hr": 40.04
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCUG0NJeA0/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "દાહોદ રેલવે વિભાગમાં માતાના અવસાન બાદ પુત્રને રહેમરાહે નોકરી અપાવવાના બદલામાં રૂ. 1 લાખની લાંચ લેતા સ્ટાફ વેલ્ફેર ઈન્સ્પેક્ટર રાકેશ દુર્ગાસીંગ ધાભાઇ ઝડપાઈ ગયા છે. \n\nઅગાઉ રૂ. 50 હજાર લીધા બાદ વધુ રૂ. 1 લાખની માગણી કરાતાં ફરિયાદીએ વડોદરા એસીબીનો સંપર્ક કર્યો હતો. એસીબીની ટીમે રેલવ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#acbgujarat",
-        "#ભ્રષ્ટાચાર",
-        "#રેલવે",
-        "#લાંચ",
-        "#વડોદરાacb"
-      ],
-      "posted_at": "2026-12-17T04:26:35+00:00",
-      "likes": 677,
-      "comments": 2,
-      "engagement": 679,
-      "velocity_per_hr": 34.76
-    },
-    {
-      "url": "https://www.instagram.com/p/DhHt4VYTktM/",
-      "account": "scroll.vadodara",
-      "caption": "✨ WAREHOUSE FOOTWEAR – VADODARA ✨\n\nVadodara, get ready for the wedding season with footwear that brings together style, comfort and quality! ❤️\n\nLooking for the perfect footwear to match your traditional outfits, wedding looks or everyday style? Explore an amazing collection for…",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-19T06:49:19+00:00",
-      "likes": 173,
-      "comments": 0,
-      "engagement": 173,
-      "velocity_per_hr": 34.48
     },
     {
       "url": "https://www.instagram.com/p/DhNdl7yAz7o/",
@@ -3161,45 +2977,6 @@
       "velocity_per_hr": 27.6
     },
     {
-      "url": "https://www.instagram.com/p/DhHeBR8IKQj/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "રાજકોટ પોલીસે શંકાસ્પદ બ્રેઝા કારમાંથી 408 બોટલ વિદેશી દારૂ ઝડપી એક આરોપીની ધરપકડ કરી છે. \n\nકારના ચારેય દરવાજાના ગુપ્ત ખાનામાં છુપાવેલો દારૂ અને વાહન મળી કુલ ₹6,39,008 નો મુદ્દામાલ જપ્ત કરી પ્રોહિબિશન એક્ટ હેઠળ વધુ તપાસ હાથ ધરાઈ છે.\n\n#Rajkot #Gujarat #RajkotPolice #LiquorSeizure",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#liquorseizure",
-        "#rajkot",
-        "#rajkotpolice"
-      ],
-      "posted_at": "2026-12-19T04:29:16+00:00",
-      "likes": 423,
-      "comments": 0,
-      "engagement": 423,
-      "velocity_per_hr": 27.58
-    },
-    {
-      "url": "https://www.instagram.com/p/DhIBHO_Sxm5/",
-      "account": "vadodara_click",
-      "caption": "વડોદરાના ઈલોરાપાર્કમાં કલ્પતરુ ત્રણ રસ્તા પાસે પૂરઝડપે આવતી Creta કાર નાસ્તાની લારી સાથે અથડાઈ હતી. અકસ્માતમાં લારીને નુકસાન થયું હતું, જોકે સદનસીબે કોઈ જાનહાનિ થઈ નથી.\n\nગોરવા પોલીસે CCTV અને હ્યુમન સોર્સની મદદથી ભાયલીના 23 વર્ષીય શ્રીરાજસિંહ સોલંકીને ઝડપી પાડ્યો. દારૂ પીને વાહન…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gorwa",
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-19T09:34:51+00:00",
-      "likes": 12,
-      "comments": 0,
-      "engagement": 12,
-      "velocity_per_hr": 27.58
-    },
-    {
       "url": "https://www.instagram.com/p/DhNvB3coUBq/",
       "account": "scroll.vadodara",
       "caption": "A truly special chapter begins with immense pride, gratitude and a heart full of emotions! ❤️✨\n\nBeing entrusted with the responsibility of Chairperson, JITO Vadodara, is an honour I deeply cherish. My sincere thanks to the JITO Apex and Zone leadership for their faith and encour…",
@@ -3212,60 +2989,6 @@
       "comments": 11,
       "engagement": 1251,
       "velocity_per_hr": 21.53
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAyD_JozeN/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@kailashdham_cha_vighnaharta 🥹🥰🧿\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-16T14:08:13+00:00",
-      "likes": 294,
-      "comments": 1,
-      "engagement": 295,
-      "velocity_per_hr": 19.53
-    },
-    {
-      "url": "https://www.instagram.com/p/DhHRHOKp4aD/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરા જિલ્લાના પાદરા તાલુકાના મુવાલ ગામે શુક્રવારે સાંજે હાઈવે પર આવેલી ‘રાધે જ્વેલર્સ’ દુકાન બંધ કરી રહેલા માલિક પર 6થી 7 બુકાનીધારી લૂંટારુઓએ અચાનક હુ*લો કર્યો હતો. \n\nમાલિકે રોકડ અને ઘરેણાં ભરેલી બેગ ફૂટપાથ પર મૂકી કે તરત જ લૂંટારુઓએ દંડા વડે હુમલો કરી દીધો હતો અને ડર ફેલાવવા…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#muval",
-        "#padra",
-        "#padranews",
-        "#vadodara",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-19T02:38:07+00:00",
-      "likes": 840,
-      "comments": 2,
-      "engagement": 842,
-      "velocity_per_hr": 17.24
-    },
-    {
-      "url": "https://www.instagram.com/p/DhHq6bhzPXj/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "☎️ 9375762876 💁 સેલ 28 ડિસેમ્બર સુધી \n📍એરપોર્ટ ગુરુદ્વારાની સામે, મિલન પાર્ટી હોલ, વડોદરા",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-19T06:22:50+00:00",
-      "likes": 253,
-      "comments": 0,
-      "engagement": 253,
-      "velocity_per_hr": 17.24
     },
     {
       "url": "https://www.instagram.com/p/DhKtOhYAke3/",
@@ -3306,26 +3029,6 @@
       "comments": 8,
       "engagement": 831,
       "velocity_per_hr": 11.42
-    },
-    {
-      "url": "https://www.instagram.com/p/DhH8BiuoEkc/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "Vadodara mein office space ka naam ho toh Courtyard Highstreet! 🏢✨\n\nA premium commercial destination designed to give your business the right address, visibility and opportunities.\n\n📍 Vasna-Bhayli Main Road, Vadodara\n📞 70482 51518 | 95123 51518\n\nYour business deserves an address…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commercialproperty",
-        "#courtyardhighstreet",
-        "#officespacevadodara",
-        "#vadodaracommercialspace",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-19T08:50:57+00:00",
-      "likes": 19,
-      "comments": 0,
-      "engagement": 19,
-      "velocity_per_hr": 10.34
     },
     {
       "url": "https://www.instagram.com/p/DhNjj9dKI8D/",
@@ -3428,46 +3131,6 @@
       "velocity_per_hr": 6.07
     },
     {
-      "url": "https://www.instagram.com/p/DhCW0FpSC00/",
-      "account": "vadodara_click",
-      "caption": "વડોદરા શહેરના styloria સલૂનની મહિલા માલિક રશ્મિ કુંદ્રાની દાદાગીરી સામે આવી છે. બે બાઉન્સર સાથે શહેરના અકોટા વિસ્તારમાં આવેલા એક સલૂનમાં ઘૂસીને રાજા નામના યુવકને ફટકાર્યો હતો. દરમિયાન તે સલૂનની મહિલા સંચાલિકા વચ્ચે પડતાં તેને પણ લાફાવાળી કરી હતી. બન્ને બાઉન્સરોએ યુવતીના હાથ પકડી…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#akota",
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-17T04:49:28+00:00",
-      "likes": 136,
-      "comments": 4,
-      "engagement": 140,
-      "velocity_per_hr": 5.86
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCkegmIgeJ/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "Get expert guidance from our experienced counsellors and take the first step towards your study abroad journey.\n\n📞 Call us today: +91 98250 66000\n\n#NewZealandGateway #NewZealandStudentVisa #StudyInNewZealand #studyabroad #visasuccessstory",
-      "media_type": "reel",
-      "niche": "education",
-      "language": "english",
-      "hashtags": [
-        "#newzealandgateway",
-        "#newzealandstudentvisa",
-        "#studyabroad",
-        "#studyinnewzealand",
-        "#visasuccessstory"
-      ],
-      "posted_at": "2026-12-17T06:49:03+00:00",
-      "likes": 43,
-      "comments": 1,
-      "engagement": 44,
-      "velocity_per_hr": 5.86
-    },
-    {
       "url": "https://www.instagram.com/p/DhISSegoOSF/",
       "account": "1331_thirteenthirtyone",
       "caption": "Your kind of weekend in Vadodara✨🎄❤️‍🔥\n\nSufi Night Tonight🎼\n\n📍1331 Social, Sevasi\n\n[ flea, 1331, Social, jamming ]\n\n#weekendescape3 #1331social #vadodara #music #winter",
@@ -3488,114 +3151,6 @@
       "velocity_per_hr": 5.65
     },
     {
-      "url": "https://www.instagram.com/p/Dg-A7a6uso3/",
-      "account": "scroll.vadodara",
-      "caption": "Green Signal for Pending Solar Applications in Vadodara!\n\nThe wait for solar rooftop approvals in Vadodara is finally over! MGVCL and the Airport Authority have resolved their coordination issue, clearing the way for pending applications. The approval process on the solar portal…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-15T12:20:04+00:00",
-      "likes": 1694,
-      "comments": 11,
-      "engagement": 1705,
-      "velocity_per_hr": 5.07
-    },
-    {
-      "url": "https://www.instagram.com/p/DhDkzJmNvQG/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Your weekend plans just got better. 👀✨\n\nA little shopping, good food, great music and all your favourite people. That’s the vibe!\n\nWEEKEND ESCAPE 3.0 is calling! ❤️\n\n🛍️ 30+ Brands\n🍔 Food & Coffee \n🎶 Live Music & DJ Nights\n🪩 Retro, Bollywood & Sufi Nights\n🎯 Games & More!\n\n📅 18th–…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#1331social",
-        "#vadodaradiaries",
-        "#vadodaraevents",
-        "#weekendescape2026",
-        "#weekendplans"
-      ],
-      "posted_at": "2026-12-17T16:10:54+00:00",
-      "likes": 4703,
-      "comments": 50,
-      "engagement": 4753,
-      "velocity_per_hr": 3.97
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFEqcGKy4x/",
-      "account": "foodiesinourvadodara",
-      "caption": "Double the waffles, double the happiness! 😍🧇\n\nCelebrate Waffle Castle’s 2nd Anniversary with an irresistible offer! BUY 1 WAFFLE & GET YOUR SECOND WAFFLE FOR JUST ₹21! ❤️\n\nEnjoy your favourite flavours from 19th to 21st December at all three Vadodara outlets – Chhani, Waghodia &…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#anniversaryoffer",
-        "#vadodara",
-        "#vadodarafoodies",
-        "#wafflecastle",
-        "#wafflelove"
-      ],
-      "posted_at": "2026-12-18T06:09:04+00:00",
-      "likes": 383,
-      "comments": 2,
-      "engagement": 385,
-      "velocity_per_hr": 3.45
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFkJ2QoYMB/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@bajrangyuvak_mandal 🥰🥹🚩\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, G…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-18T10:42:56+00:00",
-      "likes": 122,
-      "comments": 1,
-      "engagement": 123,
-      "velocity_per_hr": 3.45
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFBeniqq2K/",
-      "account": "scroll.vadodara",
-      "caption": "20,000 Devotees Gather for Grand Celebration in Chansad\n\nThe 105th birth anniversary of Pujya Pramukh Swami Maharaj was celebrated with devotion in Chansad. The event featured cultural performances by youths and inspiring speeches by saints, followed by a grand mass aarti as ove…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-18T05:41:14+00:00",
-      "likes": 58,
-      "comments": 0,
-      "engagement": 58,
-      "velocity_per_hr": 3.45
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFr5CzthWO/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Vadodara, tonight’s plan is sorted. 🎶\n\nWeekend Escape 3.0 starts today at 1331 Social.\nSunset Afro House, Retro Night, 40+ stalls, stargazing and more.\n\n📅 18-20 Dec | ⏰ 5-11:30 PM\n📍 1331 Social, Sevasi\n\nTag your “plan banao na” friend 👇\n\n#WeekendEscape3 #1331Social #VadodaraEven…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#1331social",
-        "#thingstodoinvadodara",
-        "#vadodaraevents",
-        "#vadodaraweekendplans",
-        "#weekendescape3"
-      ],
-      "posted_at": "2026-12-18T11:52:22+00:00",
-      "likes": 1657,
-      "comments": 3,
-      "engagement": 1660,
-      "velocity_per_hr": 3.42
-    },
-    {
       "url": "https://www.instagram.com/p/DhLMta9oBb5/",
       "account": "vadodara_chintamani_views",
       "caption": "Who Santa !!? 〽️💗🙌🏻\nWe have our Maharaja 👑🥹🚩 \n@i.l.i_group \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh C…",
@@ -3614,174 +3169,6 @@
       "comments": 2,
       "engagement": 125,
       "velocity_per_hr": 2.95
-    },
-    {
-      "url": "https://www.instagram.com/p/DhABiPMi5zI/",
-      "account": "scroll.vadodara",
-      "caption": "Vadodara, are you ready? 🌿\n\nAt a time of all-round uncertainty, what should environmental action look like?\n\nJoin Gujarat Ecology Society for two days of ideas, research and action. From 168 applications, 26 finalists come together to present their work.\n\n📍 Day 1 | 17 December\nO…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#ecology",
-        "#environmentalaction",
-        "#gujaratecologysociety",
-        "#hasmukhshahmemoriallecture",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-16T07:05:15+00:00",
-      "likes": 149,
-      "comments": 0,
-      "engagement": 149,
-      "velocity_per_hr": 2.7
-    },
-    {
-      "url": "https://www.instagram.com/p/DhF6P1XpAtK/",
-      "account": "foodiesinourvadodara",
-      "caption": "Your North Indian food cravings have a new Address! 🤎 From rich gravies to flavourful starters and all your desi comforting dishes 🥘🧆🥗\n\n🌟 MUST TRY\n- Sarso Da saag - Makke di Roti\n- ⁠Paneer Patiyala - Garlic Naan\n- ⁠Daal makhani - Rice\n- ⁠Cheese chilli onion kabab\n- ⁠Gajar ka Hal…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#cafe",
-        "#dinner",
-        "#fyp",
-        "#northindian",
-        "#shozo"
-      ],
-      "posted_at": "2026-12-18T13:55:05+00:00",
-      "likes": 807,
-      "comments": 2,
-      "engagement": 809,
-      "velocity_per_hr": 2.54
-    },
-    {
-      "url": "https://www.instagram.com/p/DhBGvd-yHIV/",
-      "account": "vadodara_click",
-      "caption": "ગોવામાં યોજાયેલી IPL 2027ની મેગા હરાજીમાં વડોદરાના 21 વર્ષીય ફાસ્ટ બોલર રાજ લિંબાણીને લખનઉ સુપર જાયન્ટ્સે રૂ. 30 લાખમાં ખરીદ્યો છે. આ સમાચાર મળતા જ વડોદરામાં તેના પરિવાર અને પાડોશીઓમાં ખુશીનો માહોલ છવાઈ ગયો હતો, જાણે દિવાળી આવી હોય.\n.\n.\n#vadodara #rajlimbani #vadodaranews #gujar…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#ipl2027",
-        "#rajlimbani",
-        "#vadodara",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-16T17:08:54+00:00",
-      "likes": 191,
-      "comments": 0,
-      "engagement": 191,
-      "velocity_per_hr": 2.34
-    },
-    {
-      "url": "https://www.instagram.com/p/DhA44mDoGav/",
-      "account": "ourvadodara",
-      "caption": "YOUR WEEKEND, BUT WAY MORE EXCITING. ✨\n\nHere's what awaits you at WEEKEND ESCAPE 2026:\n\n🔭 Stargazing — Explore the universe up close. 🕹️ Arcade Games — Unlock your competitive\n side.\n🛍️ Shopping — Discover your next favourite finds. \n🎶 Music — Catch the vibe.\n🍔 Food & Drinks — F…",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-16T15:34:49+00:00",
-      "likes": 639,
-      "comments": 4,
-      "engagement": 643,
-      "velocity_per_hr": 2.06
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-KQUMSdo8/",
-      "account": "scroll.vadodara",
-      "caption": "🎉 SALE SALE SALE! IT’S OUR FOUNDER’S BIRTHDAY SALE! 💜🎂\n\nA birthday celebration calls for a little extra love, and this time, Radha Mahal By Neha is celebrating our Founder’s Birthday Week by bringing YOU an exclusive shopping treat! 🛍️✨\n\nEven during the peak wedding and festive…",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [
-        "#ethnicwear",
-        "#fyp",
-        "#radhamahalbyneha",
-        "#salealert",
-        "#viral"
-      ],
-      "posted_at": "2026-12-15T13:45:47+00:00",
-      "likes": 478,
-      "comments": 3,
-      "engagement": 481,
-      "velocity_per_hr": 2.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg_6EN4DbDY/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "A little dream is turning into a real-life celebration, and I’d love for you to be a part of it. 🤍\n\nMy first book, The Year I Found My Way Back, is getting its own little celebration, and I’m so excited to host my very first Author Meet on 10th January in Vadodara!\n\nA day filled…",
-      "media_type": "carousel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-16T05:58:51+00:00",
-      "likes": 827,
-      "comments": 24,
-      "engagement": 851,
-      "velocity_per_hr": 1.84
-    },
-    {
-      "url": "https://www.instagram.com/p/DhHev_tI3jU/",
-      "account": "propertiesinourvadodara",
-      "caption": "Vadodara mein office matlab Courtyard Highstreet — Google ki bhi zaroorat nahi! 🏢✨\nDon’t just rent space — claim a landmark.\n.\n.\n.\n📞 70482 51518 | 95123 51518\n.\n.\n.\n#CourtyardHighstreet #courtyardgroup #vadodararealestate #courtyardgroupvadodara #CommercialSpaces",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commercialspaces",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#courtyardhighstreet",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-19T04:35:02+00:00",
-      "likes": 285,
-      "comments": 0,
-      "engagement": 285,
-      "velocity_per_hr": 1.71
-    },
-    {
-      "url": "https://www.instagram.com/p/DhASRfrh6LY/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Some dreams take years to build, and one night to light up the sky. ✨🏡 \n.\n\"Aaj phir kisi ka sapna ghar ban gaya.\" Welcome to a new chapter at Courtyard Luxuria. 🎆❤️\n.\n.\n.\n.\n#CourtyardLuxuria #Gruhpravesh #NewBeginnings #courtyardgroup #vadodararealestate",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#courtyardgroup",
-        "#courtyardluxuria",
-        "#gruhpravesh",
-        "#newbeginnings",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-16T09:30:03+00:00",
-      "likes": 257,
-      "comments": 1,
-      "engagement": 258,
-      "velocity_per_hr": 1.56
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-VsN_Iy5S/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Ganapti Bappa Morya 🥹❤️🙌 \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes,…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-15T15:21:50+00:00",
-      "likes": 74,
-      "comments": 1,
-      "engagement": 75,
-      "velocity_per_hr": 1.56
     },
     {
       "url": "https://www.instagram.com/p/DhK5Wz8qeWa/",
@@ -3818,20 +3205,6 @@
       "velocity_per_hr": 1.43
     },
     {
-      "url": "https://www.instagram.com/p/Dg98CNkT74d/",
-      "account": "scroll.vadodara",
-      "caption": "Baroda, Get Ready for a Spotless Space! ✨🧹\n\nDaily cleaning isn't always enough! Kitchen grease, bathroom stains, sofa dirt and hidden dust need professional attention.\n\nWith Helper Hub Professional Deep Cleaning Services, give your home or business the deep clean it deserves!\n\n🏠…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-15T11:39:00+00:00",
-      "likes": 248,
-      "comments": 3,
-      "engagement": 251,
-      "velocity_per_hr": 1.39
-    },
-    {
       "url": "https://www.instagram.com/p/DhN8dxuI3U4/",
       "account": "vadodara_chintamani_views",
       "caption": "Last Sankasthi Chaturthi 🙌🏻🧿❤️....\n26th December 2k26\n\nFollow @vadodara_chintamani_views\n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturth…",
@@ -3850,86 +3223,6 @@
       "comments": 3,
       "engagement": 91,
       "velocity_per_hr": 1.21
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFvDgWK4Nw/",
-      "account": "foodiesinourvadodara",
-      "caption": "🍽️✨ Cravings? Saanvi’s Kitchen Has You Covered! 🤤❤️\n\nFrom delicious starters and creamy pasta to flavourful curries and buttery naan, every bite is a treat! 😍🔥\n\nMake your next dining plan extra special with mouth-watering food and a great ambience at Saanvi’s Kitchen, Vadodara!…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#foodiediaries",
-        "#foodlovers",
-        "#saanviskitchen",
-        "#vadodaraeats",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-18T12:19:10+00:00",
-      "likes": 389,
-      "comments": 0,
-      "engagement": 389,
-      "velocity_per_hr": 1.13
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-PyctO6AG/",
-      "account": "scroll.vadodara",
-      "caption": "⏳ કેન્સરની સારવાર અંગે નિષ્ણાતનો અભિપ્રાય મેળવવાની ખાસ તક હવે તમારા શહેરમાં!\n\nઅમેરિકાના જાણીતા ડૉ. સતીશ શાહ, ૩૫ વર્ષથી વધુનો અનુભવ ધરાવતા સિનિયર મેડિકલ ઓન્કોલોજિસ્ટ અને હેમેટોલોજિસ્ટ તથા Pennsylvania Cancer Specialists & Research Institute (PCSRI), USA ના સ્થાપક, આણંદ ખાતે ઉપલબ્…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "mixed",
-      "hashtags": [
-        "#anand",
-        "#cancercare",
-        "#cancerspecialist",
-        "#drsatishshah",
-        "#rayos"
-      ],
-      "posted_at": "2026-12-15T14:30:05+00:00",
-      "likes": 289,
-      "comments": 1,
-      "engagement": 290,
-      "velocity_per_hr": 1.11
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg_2PzwRjl6/",
-      "account": "leocorgym",
-      "caption": "Leocor gym : The pain of discipline is temporary. The pride of progress lasts. Make yourself your greatest project. .\n.\n.\n.\n.\n.\n#leocorgym #transformation #fitnessjourney #gymmembership #gymlover",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#fitnessjourney",
-        "#gymlover",
-        "#gymmembership",
-        "#leocorgym",
-        "#transformation"
-      ],
-      "posted_at": "2026-12-16T05:33:45+00:00",
-      "likes": 749,
-      "comments": 4,
-      "engagement": 753,
-      "velocity_per_hr": 1.04
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2AFzMonRE/",
-      "account": "foodiesinourvadodara",
-      "caption": "Sardiyon ka asli maza toh desi flavours ke saath hi aata hai! ❤️🌾\n\nFrom authentic Sarson Da Saag & Makki Di Roti to smoky Baingan Bharta, Haldi Mutter Di Sabzi, Mooli De Parathe and everyone's favourite Gajar Ka Halwa – Jassi De Parathe has brought together all your winter favou…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#jassiandco",
-        "#jassideparathe",
-        "#makkidiroti",
-        "#sarsondasaag",
-        "#winterspecial"
-      ],
-      "posted_at": "2026-12-12T09:39:49+00:00",
-      "likes": 3760,
-      "comments": 9,
-      "engagement": 3769,
-      "velocity_per_hr": 0.94
     },
     {
       "url": "https://www.instagram.com/p/DhKKCXEB7T6/",
@@ -3952,20 +3245,6 @@
       "velocity_per_hr": 0.87
     },
     {
-      "url": "https://www.instagram.com/p/Dg9XlSkt2t5/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Ah sh*t, here we go again.\nAnother day, another mission to get beers in Gujarat. Except this time, it's completely legal. 🍻\n\n[1331 Social, Coffee Beer, GTA San Andreas, Mission Passed, Dry State, Gujarat, Vadodara, Zero Alcohol]",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-15T06:20:43+00:00",
-      "likes": 333,
-      "comments": 52,
-      "engagement": 385,
-      "velocity_per_hr": 0.78
-    },
-    {
       "url": "https://www.instagram.com/p/DhK3_xgoPR1/",
       "account": "vadodara_chintamani_views",
       "caption": "@ekdant_yuvak_mandal_official made By @thebharatkahar \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chatur…",
@@ -3984,65 +3263,6 @@
       "comments": 0,
       "engagement": 41,
       "velocity_per_hr": 0.74
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFF3cNpXXG/",
-      "account": "gazracafe",
-      "caption": "An evening immersed in the poetry of love, the ache of longing, and the many shades of life.\n\nNirmohi brings you an intimate musical experience celebrating the timeless beauty of Thumri, presented by Hindustani classical vocalist Shivani Kallianpur.\n\nThrough evocative melodies a…",
-      "media_type": "carousel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#hindustaniclassicalmusic",
-        "#nirmohi",
-        "#shivanikallianpur",
-        "#thumri"
-      ],
-      "posted_at": "2026-12-18T06:18:10+00:00",
-      "likes": 304,
-      "comments": 18,
-      "engagement": 322,
-      "velocity_per_hr": 0.65
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg7jX1Dyd5t/",
-      "account": "styloriastudio",
-      "caption": "Your Beauty Destination Awaits! ✨\n\nGet ready to pamper yourself and elevate your style at Styloria Hair Studio & Lounge! 💇‍♀️💅\n\nFrom stunning hairstyles to gorgeous nail art, we’re here to make you look and feel your best. ❤️\n\nVisit us and experience beauty, style & luxury under…",
-      "media_type": "photo",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#beautylounge",
-        "#haircare",
-        "#hairstudio",
-        "#nailart",
-        "#styloria"
-      ],
-      "posted_at": "2026-12-14T13:26:40+00:00",
-      "likes": 66,
-      "comments": 4,
-      "engagement": 70,
-      "velocity_per_hr": 0.6
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-DZmCx507/",
-      "account": "styloriastudio",
-      "caption": "New haircut, new confidence, same beautiful you! ✨💇‍♀️\nA fresh chop, a flawless bob & a whole new vibe! \n\nBecause the right haircut changes everything. 🤍\n\n📍 Get your perfect makeover at Styloria Studio!\n\n#StyloriaStudio #BobHaircut #HairTransformation #FreshLook #HairGoals",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "english",
-      "hashtags": [
-        "#bobhaircut",
-        "#freshlook",
-        "#hairgoals",
-        "#hairtransformation",
-        "#styloriastudio"
-      ],
-      "posted_at": "2026-12-15T12:43:04+00:00",
-      "likes": 106,
-      "comments": 4,
-      "engagement": 110,
-      "velocity_per_hr": 0.54
     },
     {
       "url": "https://www.instagram.com/p/DhIguFgJSce/",
@@ -4083,116 +3303,6 @@
       "velocity_per_hr": 0.43
     },
     {
-      "url": "https://www.instagram.com/p/Dg-WJI4SKYs/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Vadodara, don't make plans you'll regret missing this. 👀\n\n3 nights. 40+ stalls. Music, shopping & crafted beer.\n\n18–20 OCT. You coming, or just watching the stories? 😉\n\n[Weekend Escape 3.0, Vadodara Events, Things To Do In Vadodara, Vadodara Weekend Plans, Music Festival Vadodar…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-15T15:25:06+00:00",
-      "likes": 190,
-      "comments": 0,
-      "engagement": 190,
-      "velocity_per_hr": 0.39
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-AZL5IpCb/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Real stories, real smiles, and homes built on trust ✨🏡 \nHear straight from our Courtyard Luxuria homeowners about why they chose this community for their next chapter.\n.\n.\n.\n.\n#CourtyardLuxuria #Gruhpravesh #NewBeginnings #courtyardgroup #vadodararealestate",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#courtyardgroup",
-        "#courtyardluxuria",
-        "#gruhpravesh",
-        "#newbeginnings",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-15T12:16:35+00:00",
-      "likes": 184,
-      "comments": 2,
-      "engagement": 186,
-      "velocity_per_hr": 0.39
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg94bTQIS5T/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Ganpati bappa morya ❤️‍🩹🥹🧿 \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-15T11:06:47+00:00",
-      "likes": 88,
-      "comments": 6,
-      "engagement": 94,
-      "velocity_per_hr": 0.39
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAKOTvhDQ6/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરામાં WPL-2027ની મેચો રમાશે. ભારતીય ક્રિકેટ બોર્ડે જાહેર કરેલા શેડ્યૂલ મુજબ, આગામી 14 જાન્યુઆરીથી 7 ફેબ્રુઆરી દરમિયાન યોજાનારી મહિલા પ્રીમિયર લીગની કુલ 22 મેચોમાંથી પ્રથમ 11 મેચો વડોદરા અને બાકીની 11 મેચો મુંબઈમાં રમાશે.\nટૂર્નામેન્ટની શરૂઆતની મેચો વડોદરામાં યોજાશે, જ્યારે ફા…",
-      "media_type": "photo",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-16T08:20:05+00:00",
-      "likes": 43,
-      "comments": 0,
-      "engagement": 43,
-      "velocity_per_hr": 0.39
-    },
-    {
-      "url": "https://www.instagram.com/p/DhA1FxzBNM6/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના સયાજીબાગ પ્રાણી સંગ્રહાલયમાં પ્રાણીઓની સુરક્ષા વધારવા માટે ₹1.26 કરોડના ખર્ચે નવી કમ્પાઉન્ડ વોલ અને ફેન્સિંગ બનાવવામાં આવશે. આ કામગીરી માટે આકાર કન્સ્ટ્રક્શનની દરખાસ્ત સ્થાયી સમિતિ સમક્ષ મંજૂરી માટે રજૂ કરાઈ છે. મંજૂરી મળતાં જ વેટરનરી હોસ્પિટલથી સ્લોટર હાઉસ સુધી નવી દીવ…",
-      "media_type": "photo",
-      "niche": "fitness_health",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-16T14:34:40+00:00",
-      "likes": 20,
-      "comments": 0,
-      "engagement": 20,
-      "velocity_per_hr": 0.39
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCWRofBPjQ/",
-      "account": "trending.in.vadodara",
-      "caption": "🚀 Ahmedabad, get ready for 20th EngiExpo 2026 – A Mega Industrial Exhibition!\n\nDiscover the latest industrial innovations, advanced machinery, cutting-edge technology and exciting business opportunities, all under one roof!\n\nWith 500+ Participants, 1,000+ Brands, 10,000+ Product…",
-      "media_type": "reel",
-      "niche": "business",
-      "language": "english",
-      "hashtags": [
-        "#ahmedabadevents",
-        "#businessnetworking",
-        "#engiexpo2026",
-        "#industrialexhibition",
-        "#industrialtechnology"
-      ],
-      "posted_at": "2026-12-17T04:44:33+00:00",
-      "likes": 5,
-      "comments": 0,
-      "engagement": 5,
-      "velocity_per_hr": 0.39
-    },
-    {
       "url": "https://www.instagram.com/p/DhIFKLKzMIZ/",
       "account": "propertiesinourvadodara",
       "caption": "Discover premium corporate offices at Agora City Centre, Vadodara—where your business makes an impression before you say a word.\n\nCall or DM us to explore your next business address.\nCall: 7859804317\n.\n.\n#AgoraCityCentre #PremiumOffices #Vadodara #BusinessAddress #DilMaangeAgora",
@@ -4211,26 +3321,6 @@
       "comments": 0,
       "engagement": 341,
       "velocity_per_hr": 0.3
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg42UtBSo5A/",
-      "account": "styloriastudio",
-      "caption": "Have you experienced this yet..?\n\n#styloria #vadodarasalon #styloriastudio #fyp #vadodara",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#fyp",
-        "#styloria",
-        "#styloriastudio",
-        "#vadodara",
-        "#vadodarasalon"
-      ],
-      "posted_at": "2026-12-13T12:14:05+00:00",
-      "likes": 90,
-      "comments": 5,
-      "engagement": 95,
-      "velocity_per_hr": 0.28
     },
     {
       "url": "https://www.instagram.com/p/DhKm0t2Os2K/",
@@ -4253,143 +3343,6 @@
       "velocity_per_hr": 0.22
     },
     {
-      "url": "https://www.instagram.com/p/Dg4vYEloQ-7/",
-      "account": "leocorgym",
-      "caption": "LEOCOR Gym & Fitness દ્વારા LEOCOR પ્રીમિયર લિગ નુ ભાયલી વિસ્તાર મા કરવામાં આવ્યુ. #vadodara #gujjudarshan",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "mixed",
-      "hashtags": [
-        "#gujjudarshan",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-13T11:13:15+00:00",
-      "likes": 431,
-      "comments": 8,
-      "engagement": 439,
-      "velocity_per_hr": 0.12
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAUUGxxoaQ/",
-      "account": "styloriastudio",
-      "caption": "Christmas Edition nails 🎅🏻💅\n\n#styloria #styloriabeautysalon #vadodarasalon #fyp #nails",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#fyp",
-        "#nails",
-        "#styloria",
-        "#styloriabeautysalon",
-        "#vadodarasalon"
-      ],
-      "posted_at": "2026-12-16T09:51:02+00:00",
-      "likes": 27,
-      "comments": 2,
-      "engagement": 29,
-      "velocity_per_hr": 0.1
-    },
-    {
-      "url": "https://www.instagram.com/p/Dgo1-xMiuA3/",
-      "account": "leocorgym",
-      "caption": "Kisi ko batana mat 🤫\n\n#leocor\n#leocorgym\n#warehousegym \n#vadodara \n#gymandfitness",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#gymandfitness",
-        "#leocor",
-        "#leocorgym",
-        "#vadodara",
-        "#warehousegym"
-      ],
-      "posted_at": "2026-12-07T07:02:51+00:00",
-      "likes": 169,
-      "comments": 1,
-      "engagement": 170,
-      "velocity_per_hr": 0.08
-    },
-    {
-      "url": "https://www.instagram.com/p/DgzebqwqrP8/",
-      "account": "foodiesinourvadodara",
-      "caption": "Same iconic taste, a bigger & better experience! ✨\n\nFrom your favourite authentic farshan to irresistible sweets and delicious snacks, every bite celebrates our rich heritage of taste and quality.\n\nVisit our all new premium Jagdish Farshan outlet and indulge in your favourite fl…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#jagdishfarsan",
-        "#newoutlet",
-        "#newviproad",
-        "#tasteoftradition",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-11T10:08:28+00:00",
-      "likes": 634,
-      "comments": 4,
-      "engagement": 638,
-      "velocity_per_hr": 0.04
-    },
-    {
-      "url": "https://www.instagram.com/p/DgztC7jqWTB/",
-      "account": "foodiesinourvadodara",
-      "caption": "🍽️✨ Cravings? Saanvi’s Kitchen Has You Covered! 🤤❤️\n\nFrom delicious starters and creamy pasta to flavourful curries and buttery naan, every bite is a treat! 😍🔥\n\nMake your next dining plan extra special with mouth-watering food and a great ambience at Saanvi’s Kitchen, Vadodara!…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#foodiediaries",
-        "#foodlovers",
-        "#saanviskitchen",
-        "#vadodaraeats",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-11T12:15:08+00:00",
-      "likes": 602,
-      "comments": 0,
-      "engagement": 602,
-      "velocity_per_hr": 0.04
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2oS2RI-eP/",
-      "account": "foodiesinourvadodara",
-      "caption": "Your Big Day Deserves The Best Of Everything!\n\n✨ 3 Grand Banquet Halls\n✨ Elaborate Multi-Cuisine Food Spreads\n✨ 22 Comfortable Guest Rooms\n✨ Exceptional Service & Hospitality\n✨ Thoughtfully Managed Celebrations\n\nFrom your first wedding ritual to the final farewell, we bring ever…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#grandweddings",
-        "#tarasuns",
-        "#tarasunsweddings",
-        "#vadodaraweddings",
-        "#weddingvenuevadodara"
-      ],
-      "posted_at": "2026-12-12T15:31:36+00:00",
-      "likes": 177,
-      "comments": 0,
-      "engagement": 177,
-      "velocity_per_hr": 0.04
-    },
-    {
-      "url": "https://www.instagram.com/p/DghtU7kBXT5/",
-      "account": "gazracafe",
-      "caption": "Our Maharashtrian thali is here, \n& it’s serving full swaad!\nPot bharun khaa, mann bharun jaa✨\n\nGazra special. Only on weekends. \nEvery Saturday and Sunday 🍛\n\n#gazracafe #vadodara #maharashtraianthali #marathifood #fypage \n\n( Maharashtraian thali in Vadodara, marathi food, gazra…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#fypage",
-        "#gazracafe",
-        "#maharashtraianthali",
-        "#marathifood",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-04T12:30:04+00:00",
-      "likes": 103,
-      "comments": 3,
-      "engagement": 106,
-      "velocity_per_hr": 0.04
-    },
-    {
       "url": "https://www.instagram.com/p/DhLF_vDhUeT/",
       "account": "trending.in.vadodara",
       "caption": "વડોદરામાં ન્યૂઝીલેન્ડમાં નોકરી મેળવવાનું સપનું જોતા આશરે 30 યુવાનો પાસેથી ₹46 લાખ પડાવી લેવામાં આવ્યા છે. આરોપીએ યુવાનોને ન્યૂઝીલેન્ડમાં નોકરી અને વિઝાની વ્યવસ્થા કરાવવાનું વચન આપ્યું હતું.\nઆ મામલે ફરિયાદ નોંધાયા બાદ પોલીસે છેતરપિંડી અંગે તપાસ શરૂ કરી છે.\n.\n#vadodara #baroda #va…",
@@ -4408,346 +3361,6 @@
       "velocity_per_hr": 0.04
     },
     {
-      "url": "https://www.instagram.com/p/Dg32HnrCHn5/",
-      "account": "leocorgym",
-      "caption": "",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "other",
-      "hashtags": [],
-      "posted_at": "2026-12-13T02:50:47+00:00",
-      "likes": 163,
-      "comments": 0,
-      "engagement": 163,
-      "velocity_per_hr": 0.02
-    },
-    {
-      "url": "https://www.instagram.com/p/DgxUarLJ7Kz/",
-      "account": "foodiesinourvadodara",
-      "caption": "A little tradition, a lot of festive cheer and a generous sprinkle of Christmas magic! \n\nChristmas celebrations begin long before the cake comes out of the oven!\n\nThe age-old tradition of cake mixing brings together dried fruits, nuts, aromatic spices and, most importantly, peop…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#cakemixingceremony",
-        "#christmasattarasuns",
-        "#christmastraditions",
-        "#festiveseason",
-        "#tarasuns"
-      ],
-      "posted_at": "2026-12-10T14:00:05+00:00",
-      "likes": 609,
-      "comments": 0,
-      "engagement": 609,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC7qKGPqWK/",
-      "account": "propertiesinourvadodara",
-      "caption": "Create beautiful beginnings in a home that defines grandeur at Ananta Stanford Luxor,\nBy Ananta and Dharma ✨\n\n📍: Bhayli Canal Road, Vadodara.\n📞: +91 89805 51113\n\n T&C apply.\n\n#anantabusinesscorp #dharmabuilders #stanfordluxor #vadodara #explore \n\nPR/GJ/VADODARA/VADODARA/Vadodara…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#dharmabuilders",
-        "#explore",
-        "#stanfordluxor",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-17T10:11:57+00:00",
-      "likes": 394,
-      "comments": 3,
-      "engagement": 397,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DgP-fsgui8U/",
-      "account": "gazracafe",
-      "caption": "Gazra ka swaad, ab Mumbai mein bhi✨\nAaiyega zaroor🙌🏻\n\n🍱The Great Indian Feast Trail\n📍Jio World Garden, BKC\n🏪Desert Carvan: 64\n🗓️27-29 November \n\n#gazracafe #mumbai #thegreatindianfeasttrail #foodfest #2026",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#2026",
-        "#foodfest",
-        "#gazracafe",
-        "#mumbai",
-        "#thegreatindianfeasttrail"
-      ],
-      "posted_at": "2026-11-27T15:19:30+00:00",
-      "likes": 377,
-      "comments": 16,
-      "engagement": 393,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4Blw-hch4/",
-      "account": "propertiesinourvadodara",
-      "caption": "Smart founders don’t just build great products-they pick high-visibility locations where footfall compounds every day. 📊📍\n.\nExplore shops, showrooms, and offices at Courtyard Avalon🔑🏗️\n.\n.\n.\n.\n.\n.\n📍Gotri , Vadodara\n📞 - 70432 51518\n.\n.\n.\n#courtyardavalon #commercialproperty #cour…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commercialproperty",
-        "#courtyardavalon",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-13T04:30:04+00:00",
-      "likes": 386,
-      "comments": 1,
-      "engagement": 387,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg7nFGaNxu-/",
-      "account": "propertiesinourvadodara",
-      "caption": "72 residences. Just 2 homes per floor. A level of privacy that’s hard to find.\n\nIntroducing STALLION 72 — a bespoke residential address by Ananta & Dhanani, located in New Alkapuri, within VMC limits.\n\nFrom private foyers and dedicated owners’ lifts to expansive 2,500 sq. ft. on…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#luxuryrealestate",
-        "#newalkapuri",
-        "#premiumresidences",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-14T13:57:51+00:00",
-      "likes": 381,
-      "comments": 1,
-      "engagement": 382,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhDTML2qGFX/",
-      "account": "foodiesinourvadodara",
-      "caption": "Make your Christmas merry, musical and absolutely delicious!\n\nDon't leave your Christmas plans to the last minute. Reserve your table today!\n\nAt Tarasuns Hotel Vadodara \nContact us: 0265 681 8283 / 0265 681 8293\n\n#Tarasuns #ChristmasAtTarasuns #ChristmasCelebrations #ChristmasSp…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#christmasattarasuns",
-        "#christmascelebrations",
-        "#christmasspecial",
-        "#tarasuns",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-17T13:37:30+00:00",
-      "likes": 272,
-      "comments": 0,
-      "engagement": 272,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhE5jWzOlR1/",
-      "account": "scroll.vadodara",
-      "caption": "Big Dreams Begin with the Right Education!\n\nEvery child has a unique potential. The right school helps them discover it, nurture it and turn it into something extraordinary.\n\nGive your child a meaningful start with Mount Litera Zee School, one of India's leading K-12 school netw…",
-      "media_type": "reel",
-      "niche": "education",
-      "language": "english",
-      "hashtags": [
-        "#admissionsopen",
-        "#futurebeginshere",
-        "#mountliterazeeschool",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-18T04:30:06+00:00",
-      "likes": 205,
-      "comments": 0,
-      "engagement": 205,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFWYWuC5Ne/",
-      "account": "scroll.vadodara",
-      "caption": "Vadodara, let's manifest together ✨\n\nWhether it's travelling or settling down to abroad, earning more, personal growth, reading more or ticking off your bucket list, it's time to put your goals on paper!\n\nIntroducing VISION BOARD 2027, a fun, guided vision board workshop, where…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-18T08:43:26+00:00",
-      "likes": 198,
-      "comments": 1,
-      "engagement": 199,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Df9HpYmoMLk/",
-      "account": "gazracafe",
-      "caption": "Why is it so easy to say no to our own happiness?\nTag someone who needs to hear this 🤍\n\nMy storytelling show, Alag Is Not Galat, is about the stories we tell ourselves, and what happens when we finally question them.\n\nNow coming to Gujarat:\nVadodara, @gazracafe : Nov 21, 7:30 PM…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-11-20T07:28:55+00:00",
-      "likes": 179,
-      "comments": 8,
-      "engagement": 187,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg7YR7oIowf/",
-      "account": "courtyardgroupbaroda",
-      "caption": "From handover milestones to a night of lights and laughter—welcome to a new chapter at Courtyard Luxuria. ✨🏡🎉\n.\n.\n.\n#CourtyardLuxuria #Gruhpravesh #NewBeginnings #courtyardgroup #vadodararealestate",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#courtyardgroup",
-        "#courtyardluxuria",
-        "#gruhpravesh",
-        "#newbeginnings",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-14T11:47:27+00:00",
-      "likes": 138,
-      "comments": 0,
-      "engagement": 138,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhGI0meS0Zg/",
-      "account": "vadodara_click",
-      "caption": "આણંદમાં 11 વર્ષીય મુક્ત પટેલને અપાઈ અંતિમ વિદાય, સંત સ્વરૂપે નીકળી અંતિમયાત્રા, હજારોની આંખો થઈ ભીની!\n\nઆણંદની શાળામાં શિક્ષિકા માતાની નજર સામે અચાનક ઢળી પડેલા 11 વર્ષીય મુક્ત પટેલને અંતિમ વિદાય આપવામાં આવી હતી. \n\nહાર્ટ એટેકની આશંકા વચ્ચે કરુણ નિધન પામેલો મુક્ત ભગવાન સ્વામિનારાયણ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#anand",
-        "#baroda",
-        "#gujarat",
-        "#gujaratnews",
-        "#muktpatel"
-      ],
-      "posted_at": "2026-12-18T16:03:17+00:00",
-      "likes": 117,
-      "comments": 7,
-      "engagement": 124,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DgFYkFPDiR9/",
-      "account": "gazracafe",
-      "caption": "A basket of childhood, one toffee at a time 🍬\n\nYaadon Ka Pitara, Gazra mein🥰\n\n#gazra #nostalgia #khattamitha #food #cafe",
-      "media_type": "carousel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#cafe",
-        "#food",
-        "#gazra",
-        "#khattamitha",
-        "#nostalgia"
-      ],
-      "posted_at": "2026-11-23T12:30:02+00:00",
-      "likes": 112,
-      "comments": 1,
-      "engagement": 113,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFu5uJyn-x/",
-      "account": "vadodara_click",
-      "caption": "વડોદરાવાસીઓ માટે મહત્વના સમાચાર! ⚡\nશહેરના 6 ફીડર હેઠળ આવતા વિવિધ વિસ્તારોમાં રવિવારે સવારે 9થી બપોરે 1 વાગ્યા સુધી 4 કલાક વીજ પુરવઠો બંધ રહેશે.\nઆ વિસ્તારોમાં ઉમિયા, ગુરુકુળ, શ્રીજી, કલ્યાણ, પ્રારંભ અને અંબિકા ફીડરનો સમાવેશ થાય છે.\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujar…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews",
-        "#waghodiaroad"
-      ],
-      "posted_at": "2026-12-18T12:16:47+00:00",
-      "likes": 92,
-      "comments": 0,
-      "engagement": 92,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFyNLzIPmu/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Maharaja 〽️❤️‍🔥🚩\n@kamlanagar._na._maharaja._ \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vado…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-18T12:47:25+00:00",
-      "likes": 75,
-      "comments": 8,
-      "engagement": 83,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg70Cd9og1t/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@icchapurtiganesh 🧿🥹🚩\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes, Ganp…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-14T15:49:34+00:00",
-      "likes": 80,
-      "comments": 2,
-      "engagement": 82,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFwj2BBztC/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Crore ka ghar hai?\" Nahi, Courtyard Altamount hai! 😉🗝️\n.\n.\n🏠 3 BHK Apartments \n📍Bhaili TP3, Vadodara.\n.\n.\n.\n#CourtyardAltamount #CourtyardGroup #VadodaraRealEstate #BhailiProperty #3BHKVadodara",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#3bhkvadodara",
-        "#bhailiproperty",
-        "#courtyardaltamount",
-        "#courtyardgroup",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-18T12:31:34+00:00",
-      "likes": 41,
-      "comments": 0,
-      "engagement": 41,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhGFnjayS5e/",
-      "account": "vadodara_click",
-      "caption": "Vadodara, the countdown to your next big Apple upgrade is officially on! Unicorn Stores' Uni-Rush sale brings a flat 7% off on the iPhone 18 Pro along with exciting deals across the Apple lineup—drop by your nearest Unicorn Stores in Vadodara to lock in your pre-booking now!…",
-      "media_type": "photo",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [
-        "#appleoffers",
-        "#iphone18pro",
-        "#iphoneoffers",
-        "#unicornstores",
-        "#unirush"
-      ],
-      "posted_at": "2026-12-18T15:35:17+00:00",
-      "likes": 34,
-      "comments": 0,
-      "engagement": 34,
-      "velocity_per_hr": 0.0
-    },
-    {
       "url": "https://www.instagram.com/p/DhKTb-jhS13/",
       "account": "trending.in.vadodara",
       "caption": "વડોદરા જિલ્લાના પાદરા તાલુકાના મુવાલ ગામે રાધે જ્વેલર્સના વેપારી પર હુ*મલો કરી આશરે 7 શખ્સોએ ₹9.50 લાખની લૂં*ટ ચલાવી હતી. 18 ડિસેમ્બરે દુકાન બંધ કરતી વખતે બનેલી આ ઘટનામાં વેપારી પાર્થ પટેલ અને તેમના કાકા ચેતનભાઈને ઈ*જા પહોંચી હતી.\nલૂં*ટારુઓ ₹7 લાખના ચાંદીના દાગીના અને ₹2.50 લાખ…",
@@ -4763,100 +3376,6 @@
       "likes": 30,
       "comments": 0,
       "engagement": 30,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9qF2FhJ3f/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના ગોરવા પંચવટી કેનાલ પાસે રખડતા ઢોર પકડવાની કામગીરી દરમિયાન કોર્પોરેશનના સુપરવાઇઝર સૈયદ સલીમુદ્દીન પર હુ*મલો થયો હતો. ભાવેશ ઉર્ફે ભાવલાએ તેમની સાથે બોલાચાલી કરી ઝપાઝપી કરી અને જા*નથી મા*રી નાખવાની ધમકી આપી હતી. ગોરવા પોલીસે આરોપી વિરુદ્ધ ગુનો નોંધી કાર્યવાહી હાથ ધરી છે.\n.…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-15T09:00:49+00:00",
-      "likes": 28,
-      "comments": 0,
-      "engagement": 28,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAIHT1Ifjb/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Looking for a prime commercial address that elevates your brand identity? 🏢📈 \nDiscover premium office spaces designed for growth and visibility at Courtyard Highstreet.\n.\n.\n.\n📞 70482 51518 | 95123 51518\n.\n.\n.\n#CourtyardHighstreet #courtyardgroup #vadodararealestate #courtyardgro…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commercialspaces",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#courtyardhighstreet",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-16T08:02:07+00:00",
-      "likes": 24,
-      "comments": 0,
-      "engagement": 24,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFKGd0h9Kn/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરા શહેરમાં પાણીની લાઈન જોડાણ અને ફ્લો મીટર સ્થાપિત કરવાની કામગીરીને કારણે આજે 18 ડિસેમ્બરે અનેક વિસ્તારોમાં પાણી પુરવઠાને અસર થશે. સયાજીપુરા, બાપોદ, કપુરાઈ, પાણીગેટ, ગાજરાવાડી, સોમા તળાવ અને દંતેશ્વર સહિતના વિસ્તારોમાં ઓછા પ્રેશરથી અને ઓછા સમય માટે પાણી મળશે.\n.\n#vadodara #ba…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-18T06:55:22+00:00",
-      "likes": 16,
-      "comments": 0,
-      "engagement": 16,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFwhBJBJ_O/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના સયાજીગંજ વિસ્તારમાં છૂટા નાણાં પૂરા પાડવાના વ્યવસાયમાં 5% કમિશન આપવાની લાલચ આપીને સુરતના વેપારી પાસેથી ₹10 લાખ પડાવી લેવામાં આવ્યા હોવાની ફરિયાદ નોંધાઈ છે. આ મામલે જ્ઞાનેન્દ્ર ભારદ્વાજ, અરશદ મૈરાજ અહેમદ અને શર્મા નામના ત્રણ વ્યક્તિઓ સામે પોલીસ ફરિયાદ નોંધાઈ છે.\n.\n#vadod…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-18T12:30:53+00:00",
-      "likes": 14,
-      "comments": 0,
-      "engagement": 14,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhDTV_bgEyE/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Say goodbye to monthly rent stress and hello to an address of your own 🏡✨\n.\n.\n.\n🏡 - 3 BHK homes\n📍- Bhayli TP-5, Vadodara\n.\n.\n.\n#CourtyardRegaliaII #BhayliVadodara #3BHKHomes #VadodaraRealEstate #courtyardgroupvadodara",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#3bhkhomes",
-        "#bhaylivadodara",
-        "#courtyardgroupvadodara",
-        "#courtyardregaliaii",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-17T13:37:44+00:00",
-      "likes": 11,
-      "comments": 0,
-      "engagement": 11,
       "velocity_per_hr": 0.0
     },
     {
@@ -4880,137 +3399,6 @@
       "velocity_per_hr": 0.0
     },
     {
-      "url": "https://www.instagram.com/p/DhHsZImBvyw/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના ડોગ લવર્સ અને પેટ પેરેન્ટ્સ માટે 'Dogs of Vadodara Season 3'નું આયોજન કરવામાં આવ્યું છે. 19 અને 20 ડિસેમ્બરે સાંજે 5થી રાત્રે 11 વાગ્યા સુધી અંકોડિયા રોડ પર આવેલા The Pet Sitter ખાતે આ બે દિવસીય ઇવેન્ટ યોજાશે.\nઆ કાર્યક્રમમાં ડોગ્સ માટે ગેમ્સ અને એક્ટિવિટીઝ, ફોટો બૂથ, શો…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-19T06:33:20+00:00",
-      "likes": 8,
-      "comments": 0,
-      "engagement": 8,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFhJZXh4GL/",
-      "account": "courtyardgroupbaroda",
-      "caption": "अपग्रेड भवः — it’s time your address matched your ambition. ✨🏢\n.\n.\n.\n#TiaraByCourtyard #BhayliRealEstate #CourtyardGroup #ApnaGhar",
-      "media_type": "photo",
-      "niche": "real_estate",
-      "language": "mixed",
-      "hashtags": [
-        "#apnaghar",
-        "#bhaylirealestate",
-        "#courtyardgroup",
-        "#tiarabycourtyard"
-      ],
-      "posted_at": "2026-12-18T10:16:34+00:00",
-      "likes": 7,
-      "comments": 0,
-      "engagement": 7,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/DhGFeBThFI3/",
-      "account": "trending.in.vadodara",
-      "caption": "Vadodara, the countdown to your next big Apple upgrade is officially on! Unicorn Stores’ Uni-Rush sale brings a flat 7% off on the iPhone 18 Pro along with exciting deals across the Apple lineup—drop by your nearest Unicorn Stores in Vadodara to lock in your pre-booking now!…",
-      "media_type": "photo",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [
-        "#appleoffers",
-        "#iphone18pro",
-        "#iphoneoffers",
-        "#unicornstores",
-        "#unirush"
-      ],
-      "posted_at": "2026-12-18T15:34:03+00:00",
-      "likes": 7,
-      "comments": 0,
-      "engagement": 7,
-      "velocity_per_hr": 0.0
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg0WYMNK_Zn/",
-      "account": "vadodara_chintamani_views",
-      "caption": "12 December : Sankashti Chaturthi ❤️\n.\n.\n@shreechittesthan_yuvamandal\n\nCapture by: Susmit Vaishnav\n\nFollow: @divine_mangalmurti_of_vadodara\n\n#VadodaraGanpati\n#VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bapp…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-11T18:16:09+00:00",
-      "likes": 12011,
-      "comments": 48,
-      "engagement": 12059,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg10vE2zSca/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "GUJARAT, IT'S FINALLY BEER O'CLOCK. 🍻\n\nThe beer you've been missing. The coffee you never saw coming.\n\nAll the buzz. Zero booze.\n\nCOFFEE BEER is officially live at 1331.\n\nTag your beer buddy. It's time to catch up!\n\n[Coffee Beer, 1331 Coffee, Dry State, Gujarat, Vadodara, Zero A…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-12T08:01:18+00:00",
-      "likes": 6352,
-      "comments": 177,
-      "engagement": 6529,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9LzJ3NSmP/",
-      "account": "scroll.vadodara",
-      "caption": "Vadodara, your winter wardrobe upgrade starts here! 🧥❤️\n\nFashion Adda is back with its BIGGEST Korean Winter Wear Collection! From cute winter one-pieces to trendy styles for men & women, there’s something for everyone.\n\n✨ Prices starting at just ₹199!\n🛍️ 15th to 28th December…",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [
-        "#christmas",
-        "#fashion",
-        "#vadodarasale",
-        "#viral",
-        "#winters"
-      ],
-      "posted_at": "2026-12-15T04:37:36+00:00",
-      "likes": 4728,
-      "comments": 32,
-      "engagement": 4760,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhA15a9IdXu/",
-      "account": "ourvadodara",
-      "caption": "A proud moment for Baroda Cricket!\n\nMr. Pranav Amin congratulates Raj Limbani on being picked by Lucknow Super Giants for IPL 2027.\n\nWishing him great success as he embarks on this exciting new journey!\n\n#barodacricket #LucknowSuperGiants #IPL2027 #buildingtomorrowchampions #BCA",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "english",
-      "hashtags": [
-        "#barodacricket",
-        "#bca",
-        "#buildingtomorrowchampions",
-        "#ipl2027",
-        "#lucknowsupergiants"
-      ],
-      "posted_at": "2026-12-16T14:43:39+00:00",
-      "likes": 4186,
-      "comments": 47,
-      "engagement": 4233,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhPTAIYALg5/",
       "account": "ourvadodara",
       "caption": "Rashmi Still Missing, But Police Find Her BMW!\n\nIn the salon assault case, Vadodara Crime Branch has seized the BMW allegedly used by accused Rashmi Kundra and her two bouncers. Rashmi reportedly handed the car over to an employee before fleeing. The vehicle was found hidden in…",
@@ -5022,94 +3410,6 @@
       "likes": 4056,
       "comments": 26,
       "engagement": 4082,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg5drRSqZTE/",
-      "account": "vadodara_chintamani_views",
-      "caption": "Bappa ❤️\n\nCapture by: Susmit Vaishnav\n\nFollow: @divine_mangalmurti_of_vadodara\n\n#viralreels\n#VadodaraGaneshUtsav #Baroda #love #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibe…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#love",
-        "#vadodaraganeshutsav",
-        "#vadodaraphotography",
-        "#viralreels"
-      ],
-      "posted_at": "2026-12-13T17:55:49+00:00",
-      "likes": 2890,
-      "comments": 56,
-      "engagement": 2946,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DglWRcAoIvX/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Your kind of night in Vadodara🤌🏻❤️\n\n📍1331 Social, Sevasi\n\n#jamming #winter #1331 #friendship #vadodara\n\n[bollywood, jamming, music, cafe ]",
-      "media_type": "reel",
-      "niche": "entertainment",
-      "language": "english",
-      "hashtags": [
-        "#1331",
-        "#friendship",
-        "#jamming",
-        "#vadodara",
-        "#winter"
-      ],
-      "posted_at": "2026-12-05T22:29:17+00:00",
-      "likes": 2918,
-      "comments": 25,
-      "engagement": 2943,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCktBPogiO/",
-      "account": "ourvadodara",
-      "caption": "Father Catches Daughter Falling From Balcony, Saves Her Life!\n\nA shocking incident occurred in Nepal’s Rautahat district, where a young girl suddenly fell from her home’s second-floor balcony. Her father rushed forward and caught her mid-air before she hit the ground. CCTV foota…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T06:52:16+00:00",
-      "likes": 2778,
-      "comments": 15,
-      "engagement": 2793,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg31TzZSFJU/",
-      "account": "propertiesinourvadodara",
-      "caption": "Beyond square footage lies the art of proportion, perspective and presence brought to life for you at Stallion 72 by Ananta and Dhanani\n\n🏡 Experience House Launch Offer\n₹1.95Cr❌ → ₹1.80Cr Only✅\n\nDate: 13th December 2026\nTime: 11:00 AM onwards\nLocation: New Alkapuri, Vadodara.\nCo…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#dhananirealty",
-        "#limitlessproductions",
-        "#stallion72",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-13T02:45:36+00:00",
-      "likes": 2329,
-      "comments": 11,
-      "engagement": 2340,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhBGgfMyp03/",
-      "account": "ourvadodara",
-      "caption": "જમીન વિવાદમાં RTI એક્ટિવિસ્ટ અરવિંદ સિંધા સહિત ત્રણેય આરોપીઓને જેલહવાલે!\n\nવડોદરાના મુજમહુડા વિસ્તારમાં વિશ્વામિત્રી બ્રિજ નજીક જમીન વિવાદે નવો વળાંક લીધો છે. ખાનગી જમીનમાં ઘૂસીને બાંધકામ અટકાવવા, મજૂરોને ધમકાવવા અને સરકારી જમીન હોવાનો દાવો કરી દાદાગીરી કરવાના આક્ષેપ સાથે જમીન મા…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-16T17:08:07+00:00",
-      "likes": 2289,
-      "comments": 2,
-      "engagement": 2291,
       "velocity_per_hr": null
     },
     {
@@ -5133,171 +3433,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DhAmg29Joru/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "રાજસ્થાનના જેસલમેર નજીક ભારતમાલા એક્સપ્રેસવે પર કાર અને મિની બસ વચ્ચે થયેલી સામસામેની ભીષણ ટક્કરમાં વડોદરાના ૩ શ્રદ્ધાળુઓના મો* નીપજ્યા છે. \n\nવડોદરાના અટલાદરા વિસ્તારમાં રહેતા સુશીલ દવે, તેમનાં પત્ની માનસી દવે અને ટ્વિંકલ ઓઝા તનોટ માતાના દર્શને જઈ રહ્યા હતા ત્યારે આ દુર્ઘટના સર્…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#bharatmalaexpressway",
-        "#jaisalmer",
-        "#roadaccident"
-      ],
-      "posted_at": "2026-12-16T12:29:13+00:00",
-      "likes": 2111,
-      "comments": 32,
-      "engagement": 2143,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dfhzj50q2zB/",
-      "account": "gazracafe",
-      "caption": "Delegates at AIKYAM 2026 spent time at Gazra Café, an initiative supported by Her Highness Radhikaraje Gaekwad, seeing firsthand how inclusion can become meaningful action.\n\nThe café stands for its commitment to LGBTQIA+ inclusion and for creating a space where people from every…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#aikyam2026",
-        "#gazracafe",
-        "#gujaratifood",
-        "#inclusivecommunities",
-        "#vadodara"
-      ],
-      "posted_at": "2026-11-09T16:53:47+00:00",
-      "likes": 2049,
-      "comments": 11,
-      "engagement": 2060,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCO9o5I_uM/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરા: ગોવામાં 16 ડિસેમ્બર, 2026 ના રોજ યોજાયેલી IPL 2027 ની હરાજીમાં વડોદરાના 21 વર્ષીય યુવા ઝડપી બોલર રાજ લિંબાણીને લખનૌ સુપર જાયન્ટ્સ (LSG) એ તેની બેઝ પ્રાઈસ ₹૩૦ લાખમાં ખરીદીને ટીમમાં સામેલ કર્યો છે. \n\nસતત ત્રણ વર્ષ સુધી હરાજીમાં અનસોલ્ડ રહ્યા બાદ મળેલી આ શાનદાર સફળતાથી વડોદ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [
-        "#barodacricket",
-        "#ipl2027",
-        "#lucknowsupergiants",
-        "#rajlimbani",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-17T03:42:34+00:00",
-      "likes": 1869,
-      "comments": 7,
-      "engagement": 1876,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAKFhyoQ1Q/",
-      "account": "ourvadodara",
-      "caption": "રોજી-રોટી કમાવવા ગયેલા શ્રમિકો પર આવી પડ્યું સંકટ!\n\nપશ્ચિમ બંગાળની કોલસાની ખાણમાં થયેલા વિસ્ફોટે અનેક પરિવારોની ખુશીઓ છીનવી લીધી છે. ગેસ લીકેજની આશંકા વચ્ચે બચાવ કામગીરી પડકારજનક બની છે. ખાણમાં ફસાયેલા શ્રમિકોના પરિવારો આજે પણ પોતાના સ્વજનોની સુરક્ષિત વાપસીની રાહ જોઈ રહ્યા છે.",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-16T08:27:13+00:00",
-      "likes": 1797,
-      "comments": 0,
-      "engagement": 1797,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DfzXFrjBKCS/",
-      "account": "gazracafe",
-      "caption": "Diwali aayi, Gazra jagmagaya 🪔\n\nYeh rahe kuch pal.\nDiwali 2026✨\n\n#gazra #vadodara #diwali2026 #gazracafe #fypage",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#diwali2026",
-        "#fypage",
-        "#gazra",
-        "#gazracafe",
-        "#vadodara"
-      ],
-      "posted_at": "2026-11-16T12:30:43+00:00",
-      "likes": 1651,
-      "comments": 20,
-      "engagement": 1671,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg_pYO3IDeY/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરામાં ઉત્તર-પૂર્વ દિશામાંથી ફૂંકાતા બર્ફીલા પવનોને કારણે તાપમાનમાં 4 ડિગ્રીનો ઘટાડો થતાં લઘુત્તમ પારો 12.4 ડિગ્રી સેલ્સિયસ પર પહોંચી ગયો છે, જેનાથી મંગળવાર સિઝનનો સૌથી ઠંડો દિવસ બન્યો છે. \n\nકડકડતી ઠંડીથી બચવા લોકોએ ગરમ કપડાં પહેરવાનું શરૂ કર્યું છે, જ્યારે હવામાન વિભાગે આગામ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#ઠંડી",
-        "#તાપમાન",
-        "#વડોદરા",
-        "#શિયાળો",
-        "#હવામાન"
-      ],
-      "posted_at": "2026-12-16T03:34:46+00:00",
-      "likes": 1635,
-      "comments": 1,
-      "engagement": 1636,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-ScsvpUq5/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "ગુજરાતના બનાસકાંઠા જિલ્લામાં પાલનપુર-આબુ રોડ હાઈવે પર ચિત્રાસણી નજીક તેલ ભરેલું એક ટેન્કર અચાનક પલટી મારી જતાં રસ્તા પર મોટી માત્રામાં તેલ ઢોળાયું હતું. \n\nઆ ઘટનાની જાણ થતાં જ આસપાસના સ્થાનિક લોકો ડબ્બા, ડોલ અને વાસણો લઈને ઘટનાસ્થળે દોડી આવ્યા હતા અને રસ્તા પર વહી રહેલું તેલ ભરીન…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#banaskantha",
-        "#chitrasani",
-        "#gujaratnews",
-        "#palanpurabuhighway"
-      ],
-      "posted_at": "2026-12-15T14:54:49+00:00",
-      "likes": 1576,
-      "comments": 11,
-      "engagement": 1587,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg95hJWpCxo/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "પોરબંદરના ખાપટ વિસ્તારમાં 28 વર્ષીય યુવક અશોકભાઈના નિ*ન બાદ તેમની અંતિમયાત્રા પાછળ ‘બડિયો’ નામનો શ્વાન અંદાજે 5થી 7 કિલોમીટર સુધી સતત દોડતો રહ્યો હતો. \n\nસ્થાનિકોના જણાવ્યા મુજબ યુવક અને રહીશો આ શ્વાનને નિયમિત ખોરાક આપતા હતા. સ્મશાન પહોંચ્યા બાદ પણ અંતિમ સંસ્કાર પૂર્ણ થયા ત્યાં સ…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [
-        "#dogloyalty",
-        "#gujaratnews",
-        "#loyaldog",
-        "#porbandarnews",
-        "#viralvideo"
-      ],
-      "posted_at": "2026-12-15T11:15:06+00:00",
-      "likes": 1542,
-      "comments": 14,
-      "engagement": 1556,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCG-2AFZdj/",
-      "account": "ourvadodara",
-      "caption": "What’s the Universe Holding for You Today? Check Out Your Horoscope!\n\nઆજના દિવસ માટે શું છે ગ્રહો ની ચાલ – આજ નું રાશિફળ",
-      "media_type": "carousel",
-      "niche": "other",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T02:30:01+00:00",
-      "likes": 1332,
-      "comments": 0,
-      "engagement": 1332,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhO_CTbiKFH/",
       "account": "ourvadodara",
       "caption": "What’s the Universe Holding for You Today? Check Out Your Horoscope!\n\nઆજના દિવસ માટે શું છે ગ્રહો ની ચાલ – આજ નું રાશિફળ",
@@ -5309,20 +3444,6 @@
       "likes": 1287,
       "comments": 0,
       "engagement": 1287,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCbor2hVj0/",
-      "account": "ourvadodara",
-      "caption": "Raj Limbani Leads Vadodara’s IPL Dream\n\nThree Vadodara cricketers, Raj Limbani, Safwan Patel and Atit Sheth, were shortlisted for the IPL auction, but only Raj Limbani found a buyer. Lucknow Super Giants picked the fast bowler at his base price of ₹30 lakh. Meanwhile, Safwan Pat…",
-      "media_type": "carousel",
-      "niche": "other",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T05:30:40+00:00",
-      "likes": 1211,
-      "comments": 1,
-      "engagement": 1212,
       "velocity_per_hr": null
     },
     {
@@ -5342,100 +3463,6 @@
       "likes": 1196,
       "comments": 10,
       "engagement": 1206,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg8EvemSzq1/",
-      "account": "vadodara_click",
-      "caption": "વડોદરાના અત્યંત વ્યસ્ત ગણાતા L&T સર્કલ ખાતે વાહનચાલકોને કાયમી ધોરણે ટ્રાફિકજામની સમસ્યામાંથી રાહત આપવા માટે તંત્ર દ્વારા નવીનીકરણની કામગીરી હાથ ધરવામાં આવશે. હાલમાં 22 મીટરનો વ્યાસ ધરાવતા આ સર્કલને 5થી 6 મીટર નાનું કરવાનો નિર્ણય લેવાયો છે.\n.\n.\n#vadodara #vadodaracity #vadodarane…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#landtcircle",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-14T18:15:14+00:00",
-      "likes": 1165,
-      "comments": 28,
-      "engagement": 1193,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg5IU-1IDVH/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@matruchhaya_charitable_trust 🥺❤️🙌 \n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumb…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-13T14:48:52+00:00",
-      "likes": 1154,
-      "comments": 7,
-      "engagement": 1161,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAuva3oJkm/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરાના સરદાર એસ્ટેટ વિસ્તારમાં ચાલી રહેલી નિર્માણાધીન બ્રિજની કામગીરીને કારણે રોડ પર ભારે ટ્રાફિક જામ સર્જાયો છે. સાંકડા રસ્તા અને યોગ્ય ટ્રાફિક નિયમનના અભાવે વાહનોની લાંબી કતારો લાગતાં નોકરિયાત વર્ગ સહિત સેંકડો વાહનચાલકો કલાકો સુધી ફસાયા હતા, જેને પગલે લોકોમાં ભારે રોષ જોવા મ…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [
-        "#sardarestate",
-        "#trafficjam",
-        "#vadodara",
-        "#vadodaranews",
-        "#vadodaratraffic"
-      ],
-      "posted_at": "2026-12-16T13:40:35+00:00",
-      "likes": 1102,
-      "comments": 13,
-      "engagement": 1115,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgsASJwujN4/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "Ye jagah toh dekhi dekhi lag rahi hai… 👀\n\nOh wait, isn’t this exactly like Alfresco??\n\nYES. We found our old spot back with 1331 Social - the same vibe, same ambience, and same hot chocolate 🥹\n\nYour old fun hangout spot is back. Open from 5 PM.\n\nTag the person you used to come h…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-08T12:30:13+00:00",
-      "likes": 1097,
-      "comments": 14,
-      "engagement": 1111,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DfbqKf7uz_d/",
-      "account": "gazracafe",
-      "caption": "Diwali pe sabse zaroori sawal: \n“Khana kahan hai?” \nJawab: Gazra mein.\n\nGujarati aur Marathi swaad, unlimited.\n\n📅 9, 10, 11 November\n🕛 12 PM – 3 PM aur 7 PM – 10 PM\n📍 Gazra Cafe, First Floor, RSR Community Hall, inside Maharani Chimnabai Stree Udyogalaya.\n\nAaiyega zaroor!\n\n#gazr…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#buffet",
-        "#diwali",
-        "#fypage",
-        "#gazracafe",
-        "#vadodara"
-      ],
-      "posted_at": "2026-11-07T07:36:43+00:00",
-      "likes": 911,
-      "comments": 142,
-      "engagement": 1053,
       "velocity_per_hr": null
     },
     {
@@ -5459,147 +3486,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DhAvhj4Erax/",
-      "account": "ourvadodara",
-      "caption": "ગુજરાતના 'મોંઘેરા મહેમાન' માટે 'અભ્યારણ'!\n \nગુજરાત-મધ્યપ્રદેશની સરહદ પર બદલાશે વાઈલ્ડલાઈફ નકશો? સરહદ પાર નવું ટાઈગર સેન્ચ્યુરી અને વાઘ પરિવાર ફરી વસશે? બે વાઘણ અને નવા કોરિડોર પાછળની સંપૂર્ણમાહિતી અવર વડોદરા એપ પર જાણો...",
-      "media_type": "carousel",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-16T14:00:00+00:00",
-      "likes": 997,
-      "comments": 0,
-      "engagement": 997,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgxG8sBKAMP/",
-      "account": "foodiesinourvadodara",
-      "caption": "Good food, great conversations and unfiltered opinions ✨\n\nCome experience the taste you love in a whole new setting at our newly opened Jagdish outlet. Your next family/Friends  outing or foodie catch up is sorted🙌🏻\n\n📍B-1, Aerocity, New VIP Road, Vadodara, Gujarat\n\nVisit us and…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#honestreviews",
-        "#jagdishfarshan",
-        "#newoutlet",
-        "#outingsorted",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-10T12:04:14+00:00",
-      "likes": 979,
-      "comments": 4,
-      "engagement": 983,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC2BDGn-y0/",
-      "account": "ourvadodara",
-      "caption": "Is Bakrawadi Losing Its Night-Time Security?\n\nThieves targeted 3–4 houses in Vadodara’s Bakrawadi within two days. Gold and silver jewellery worth lakhs was reportedly stolen from one home, while thieves fled after a girl woke up in another. Residents questioned night patrolling…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T09:22:18+00:00",
-      "likes": 964,
-      "comments": 1,
-      "engagement": 965,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhChr5aiJeX/",
-      "account": "ourvadodara",
-      "caption": "Pure festival energy in theatres! Rating: 2.5/5. What’s your rating?",
-      "media_type": "carousel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-17T06:23:32+00:00",
-      "likes": 856,
-      "comments": 9,
-      "engagement": 865,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgsMeL9SHTg/",
-      "account": "styloriastudio",
-      "caption": "A flawless blend of elegance, beauty & glamour! ✨💄 Enhancing her natural beauty with a touch of perfection. \n\nMakeup that speaks elegance, only at Styloria Studio! 💚\n\n#MakeupArtist #GlamMakeup #BeautyTransformation #MakeupGoals #styloriastudio",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#beautytransformation",
-        "#glammakeup",
-        "#makeupartist",
-        "#makeupgoals",
-        "#styloriastudio"
-      ],
-      "posted_at": "2026-12-08T14:15:18+00:00",
-      "likes": 751,
-      "comments": 22,
-      "engagement": 773,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg1czq0BdWL/",
-      "account": "propertiesinourvadodara",
-      "caption": "Last week was about your dream home—this week, it’s all about your dream business. ✨ \nEvery business is built on a dream and years of hard work.\n.\n.\n.\n.\nGrand Launch: 13 December\nCourtyard Avalon ⭐\n📍Gotri , Vadodara\n📞 - 70432 51518\n.\n.\n.\n#courtyardavalon #courtyardgroup #courtya…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commericalrealestate",
-        "#courtyardavalon",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-12T04:30:03+00:00",
-      "likes": 760,
-      "comments": 11,
-      "engagement": 771,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2Gekkzj3B/",
-      "account": "propertiesinourvadodara",
-      "caption": "From your living room to your fitness routine—just moments apart.✨\nYour home. Your fitness. One address.\n\n3.4.5 BHK SKY VILLAS\nOC RECEIVED\n2.5 Lakhs Sq.Ft Private Club\n.\n.\n#DilMaangeAgora #LuxuryHomes #AgoraCityCentre #Vadodara",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#agoracitycentre",
-        "#dilmaangeagora",
-        "#luxuryhomes",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-12T10:35:56+00:00",
-      "likes": 749,
-      "comments": 1,
-      "engagement": 750,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2QTbUMTkq/",
-      "account": "propertiesinourvadodara",
-      "caption": "Ananta Samara’s launch was a celebration of great expectations and even greater responses🌟\n\n#anantasamara #anantabusinesscorp #vadodara #gotri #limitlessproductions \n\nPR/GJ/VADODARA/VADODARA/Vadodara Municipal Corporation/MAA16803/050526/310331\n\n(Ananta Samara, Site Launch, Gotr…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#anantasamara",
-        "#gotri",
-        "#limitlessproductions",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-12T12:30:00+00:00",
-      "likes": 742,
-      "comments": 0,
-      "engagement": 742,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhKSz0bTjfW/",
       "account": "scroll.vadodara",
       "caption": "🚀 VIGYANVERSE 2026 – A Celebration of Science, Innovation & Imagination!🔬✨\n\nWhat an incredible experience! From exciting activities and interactive challenges to curiosity-driven learning, Vigyanverse was a spectacular celebration of young minds, scientific thinking, and limitle…",
@@ -5620,26 +3506,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DguemsxqHBA/",
-      "account": "foodiesinourvadodara",
-      "caption": "Vadodara, your next food stop is sorted🤤🔥\n\nDelicious bites, tempting flavours and a vibe worth experiencing!\n\nFrom Winter special Sweets like Panchmeva, Adadiyapak , Salam Pak that is freshly made from shudh Ghee and premium dryfruits to all new season specials like Undhiyu and…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#barodafoodies",
-        "#explorevadodara",
-        "#foodreels",
-        "#jagdishfarshan",
-        "#vadodarafood"
-      ],
-      "posted_at": "2026-12-09T11:32:58+00:00",
-      "likes": 593,
-      "comments": 2,
-      "engagement": 595,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhNQDLqEtZ4/",
       "account": "ourvadodara",
       "caption": "December 21 or January 19? The Uttarayan Question!\n\nDecember 21 marks the winter solstice, but astronomer Divyadarshan Purohit has raised questions about Uttarayan's traditional date. According to his claim, astronomical Uttarayan occurs around December 21–22, while Makar Sankra…",
@@ -5654,45 +3520,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DhCx6cHJuiv/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "કાશ્મીરમાં શિયાળાનો રંગ જામ્યો: સોનમર્ગમાં ૧૨ કલાકમાં ૧૦ ઇંચ સુધીનો બરફ પડ્યો, પ્રવાસીઓ માટે આકર્ષણનું કેન્દ્ર\n\n#kashmirdiaries😍 #sonmarg #kashmir_lovers #kashmirweather",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#kashmir_lovers",
-        "#kashmirdiaries😍",
-        "#kashmirweather",
-        "#sonmarg"
-      ],
-      "posted_at": "2026-12-17T08:46:47+00:00",
-      "likes": 557,
-      "comments": 0,
-      "engagement": 557,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg6Z0GyuMcM/",
-      "account": "scroll.vadodara",
-      "caption": "નોકરીની નવી તક, એ પણ FREE કોર્સ સાથે! 🎯\n\n18 વર્ષથી વધુ ઉંમરના અને SSC ધોરણ 10 પાસ ભાઈઓ-બહેનો માટે સરકાર માન્ય Electrition Course કરવાની સુવર્ણ તક! 🚀\n\n✅ વિનામૂલ્યે તાલીમ અને સર્ટિફિકેટ કોર્સ\n✅ માત્ર 3 થી 4 મહિનાનો કોર્સ\n✅ સોમવારથી શનિવાર, સવારે 9 થી સાંજે 4 વાગ્યા સુધી તાલીમ\n✅ ઔદ…",
-      "media_type": "reel",
-      "niche": "tech",
-      "language": "gujarati",
-      "hashtags": [
-        "#electritioncourse",
-        "#freecourse",
-        "#jobopportunity",
-        "#skilldevelopment",
-        "#skillupgradationcentre"
-      ],
-      "posted_at": "2026-12-14T02:40:06+00:00",
-      "likes": 517,
-      "comments": 2,
-      "engagement": 519,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhPnafECA5Q/",
       "account": "ourvadodara",
       "caption": "Temple Visit Turns Costly: Gold Mangalsutra Goes Missing!\n\nA woman lost her gold mangalsutra worth over ₹2.80 lakh after visiting Amba Mata Temple in Ghadiyali Pol, Vadodara. She had kept the jewellery in a bag but found it missing after reaching home. Suspecting theft by an uni…",
@@ -5704,128 +3531,6 @@
       "likes": 518,
       "comments": 1,
       "engagement": 519,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4ZZ3foGDV/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Four roads. One powerful address. ✨\n📈 Take a look inside the launch buzz of Courtyard Avalon ⭐️ .\n.\n.\n.\n#courtyardgroup #LaunchHighlights #courtyardavalon #commercialspaces #courtyardgroupvadodara",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "english",
-      "hashtags": [
-        "#commercialspaces",
-        "#courtyardavalon",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#launchhighlights"
-      ],
-      "posted_at": "2026-12-13T08:00:36+00:00",
-      "likes": 512,
-      "comments": 5,
-      "engagement": 517,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg_xxH9oqvC/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "આજે ૧૬ ડિસેમ્બર, ‘વિજય દિવસ’ના ગૌરવશાળી અવસરે સમગ્ર દેશ ભારતીય સશસ્ત્ર દળોના એ બહાદુર સપૂતોને નમન કરી રહ્યો છે, જેમની અદમ્ય હિંમત અને સર્વોચ્ચ બલિદાને ૧૯૭૧ના યુદ્ધમાં ભારતને ઐતિહાસિક વિજય અપાવ્યો હતો.\n\nપૂર્વ પાકિસ્તાનમાં બંગાળી લોકો પર થતા અત્યાચાર અને કટોકટી વચ્ચે સર્જાયેલી શરણ…",
-      "media_type": "photo",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [
-        "#1971war",
-        "#indianarmedforces",
-        "#indianarmy",
-        "#vijaydiwas",
-        "#વિજયદિવસ"
-      ],
-      "posted_at": "2026-12-16T04:49:32+00:00",
-      "likes": 508,
-      "comments": 4,
-      "engagement": 512,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dgj7ISIJf_1/",
-      "account": "foodiesinourvadodara",
-      "caption": "Your stomach said “kuch tasty ho jaaye” and we know exactly where you need to go! 👀🤤\n\nFrom cheesy cravings to desi tadka wali happiness, Enjoy Food is where your taste buds get their happy ending! ❤️🍝\n\nNow tell us, what's going on your plate first? Pink Sauce Pasta, Joc Bread or…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#enjoyfood",
-        "#foodiescene",
-        "#vadodaradiaries",
-        "#vadodaraeats",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-05T09:10:50+00:00",
-      "likes": 492,
-      "comments": 0,
-      "engagement": 492,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAY4IWpDP2/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "વડોદરા શહેર ક્રાઈમ બ્રાન્ચે ગુજસીટોક હેઠળ જામીનમુક્ત થયા બાદ શહેરમાં ૧૨ જેટલી ઘરફોડ ચોરીઓને અંજામ આપનાર સિકલીગર ગેંગના ત્રણ રીઢા આરોપીઓને ઝડપી પાડ્યા છે.\n\nતાજેતરમાં ૧૩ ડિસેમ્બરના રોજ દિવાળીપુરાની અનંતપુરા સોસાયટીમાં ચોરીના ઈરાદે ઘૂસેલા ત્રણ શખ્સોએ રહીશો જાગી જતાં ભાગતી વખતે એક ર…",
-      "media_type": "photo",
-      "niche": "real_estate",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-16T10:28:47+00:00",
-      "likes": 481,
-      "comments": 0,
-      "engagement": 481,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAIVb4lUex/",
-      "account": "ourvadodara",
-      "caption": "Gujarati Film ‘Amba’ Leaked on Telegram!\n\nGujarati film ‘Amba’, released in 310 theatres on December 11, was allegedly leaked on Telegram within two days. After the film appeared on around 10 Telegram IDs and channels, a Maninagar-based manager filed a copyright violation compla…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-16T08:03:33+00:00",
-      "likes": 477,
-      "comments": 0,
-      "engagement": 477,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgkcdUJpBtq/",
-      "account": "foodiesinourvadodara",
-      "caption": "Delhi ke iconic street food flavours ab Vadodara mein! 🤩❤️\n\nFrom chatpati chaat to delicious Delhi-style delicacies, get ready to experience the authentic taste of Delhi right here in your city!\n\nJoin us at New Delhi Food Festival – Dilli Dil Se and treat your taste buds to a fl…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#dillidilse",
-        "#foodfestival",
-        "#newdelhifoodfestival",
-        "#vadodaraevents",
-        "#vadodarafoodies"
-      ],
-      "posted_at": "2026-12-05T14:00:06+00:00",
-      "likes": 422,
-      "comments": 2,
-      "engagement": 424,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9xlaHi1nS/",
-      "account": "scroll.vadodara",
-      "caption": "India-US Trade Deal: Vadodara Sees New Export Possibilities\n\nThe Vadodara Chamber of Commerce and Industry has welcomed the India-US trade deal as a positive move for Indian industries. With tariffs potentially reaching 17%, the agreement could create new US market opportunities…",
-      "media_type": "reel",
-      "niche": "business",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-15T10:07:39+00:00",
-      "likes": 390,
-      "comments": 0,
-      "engagement": 390,
       "velocity_per_hr": null
     },
     {
@@ -5869,60 +3574,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DgzZOphhubx/",
-      "account": "propertiesinourvadodara",
-      "caption": "The next chapter of Ananta Stallion 72 begins with an invitation to its Experience House✨\n\n🏡 Experience House Launch Offer\n₹1.95Cr❌ → ₹1.80Cr Only✅\n\nDate: 13th December 2026\nTime: 11:00 AM onwards\nLocation: New Alkapuri, Vadodara.\nContact us: +91 89805 51118\n\n T&C apply.\n\n#anant…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#dhananirealty",
-        "#limitlessproductions",
-        "#stallion72",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-11T09:22:37+00:00",
-      "likes": 337,
-      "comments": 6,
-      "engagement": 343,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dgz1RGhIpkT/",
-      "account": "propertiesinourvadodara",
-      "caption": "A Landmark in the Making. A Lifestyle Worth the Wait ✨\n\nSurvi Pristine is steadily transforming an exceptional vision into reality. With construction progressing rapidly and handover expected within the next 6 months, your next chapter of refined living is closer than ever.\n\nDis…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#luxuryrealestate",
-        "#premiumresidences",
-        "#survigroup",
-        "#survipristine",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-11T13:30:56+00:00",
-      "likes": 333,
-      "comments": 1,
-      "engagement": 334,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DfxA79fhtSs/",
-      "account": "gazracafe",
-      "caption": "किसी को अपने जितना मानने के लिए\nअपने जैसा बनाना ज़रूरी है क्या?\nअलग का मतलब तो different होता है ना\nतो अलग को गलत बताना ज़रूरी है क्या?\n\nWe invite you for a special evening at Gazra Cafe of stories & reflections.\n\nAditi Surana — Mumbai-based talented artist, coach and storytelle…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-11-15T14:40:18+00:00",
-      "likes": 323,
-      "comments": 6,
-      "engagement": 329,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhMbWyUOtb8/",
       "account": "scroll.vadodara",
       "caption": "નોકરીની નવી તક, એ પણ FREE કોર્સ સાથે! 🎯\n\n18 વર્ષથી વધુ ઉંમરના અને SSC ધોરણ 10 પાસ ભાઈઓ-બહેનો માટે સરકાર માન્ય Fitter Course કરવાની સુવર્ણ તક! 🚀\n\n✅ વિનામૂલ્યે તાલીમ અને સર્ટિફિકેટ કોર્સ\n✅ માત્ર 3 થી 4 મહિનાનો કોર્સ\n✅ સોમવારથી શનિવાર, સવારે 9 થી સાંજે 4 વાગ્યા સુધી તાલીમ\n✅ ઔદ્યોગિ…",
@@ -5943,26 +3594,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/Dg9pygRSa1c/",
-      "account": "vadodara_click",
-      "caption": "વડોદરાના 4 હજાર સોલાર અરજદારોને મોટી રાહત! \nહવે રેડ ઝોનમાં NOC વગર પણ સોલાર મીટર લગાવવાની મંજૂરી મળશે. MGVCL અને એરપોર્ટ ઓથોરિટી વચ્ચેની ગૂંચવણનો ઉકેલ આવ્યો.\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujarat #vadodaraairport",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#vadodara",
-        "#vadodaraairport",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-15T08:59:10+00:00",
-      "likes": 308,
-      "comments": 0,
-      "engagement": 308,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhIbRZzSvbh/",
       "account": "vadodara_click",
       "caption": "વડોદરા પોલીસે વાહનચોરીના કેસમાં અરવિંદ જયંતીલાલ વ્યાસને ઝડપી પાડ્યો છે. પોલીસના જણાવ્યા મુજબ, આરોપી સામે રાજ્યનાં વિવિધ શહેરોમાં આશરે 76 ગુના નોંધાયેલા છે.\n\nઆરોપી પાસેથી ચોરીની 15 બાઈક મળી આવી છે. જેમાં વડોદરા શહેરમાંથી 10, વડોદરા રેલવે સ્ટેશન પાસેથી 1 તથા સુરત, દાહોદ અને હાલોલમ…",
@@ -5980,59 +3611,6 @@
       "likes": 297,
       "comments": 4,
       "engagement": 301,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAMKD3yqRm/",
-      "account": "vadodara_click",
-      "caption": "રાજસ્થાનમાં બસ-બ્રેઝાની ટક્કરથી વડોદરાના 3ના મોત, બે બાળક નોધારા થયા.\nરાજસ્થાનના જેસલમેર જિલ્લામાં ભારતમાલા એક્સપ્રેસ-વે પર કાર અને મિની બસ વચ્ચે સોમવારે(14 ડિસેમ્બરે) થયેલા ગમખ્વાર અકસ્માતમાં વડોદરાના દંપતી સહિત 3 લોકોનાં મોત નીપજ્યાં હતા. અકસ્માત બાદ આજે(16 ડિસેમ્બર) 3 લોકોના…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#bharatmalaexpressway",
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-16T08:36:59+00:00",
-      "likes": 287,
-      "comments": 8,
-      "engagement": 295,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9RfWbirJw/",
-      "account": "scroll.vadodara",
-      "caption": "🚀 Explore innovation, technology and new business opportunities at the 6th edition of Dahej Industrial Expo 2026!\n\nWith 500+ exhibitors, 60+ industry sectors and 5,000+ live demonstrations, discover the latest industrial solutions under one roof.\n\n📅 16th–18th December 2026\n📍 Ata…",
-      "media_type": "reel",
-      "niche": "business",
-      "language": "english",
-      "hashtags": [
-        "#businessopportunities",
-        "#dahejindustrialexpo2026",
-        "#gujarat",
-        "#industrialexpo"
-      ],
-      "posted_at": "2026-12-15T05:27:38+00:00",
-      "likes": 262,
-      "comments": 0,
-      "engagement": 262,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhCganMiE0K/",
-      "account": "ourvadodara",
-      "caption": "ફિલ્મ 'અંબા' ગીરનો ધબકતો શ્વાસ!\n\nનેસડાની માટીમાં ઊગેલી એક નિર્ભય દીકરીઅને સાવજની આંખોમાં ઉછરેલી અતૂટ મૈત્રી જોવી હોય તો અંબા જોવા જેવી ફિલ્મ! જ્યાં પ્રકૃતિ શ્વાસ લે છે અને સંવેદના સજીવ થાય છે.જાણો અંબાનો રીવ્યુ ourcitymedia.in પર...",
-      "media_type": "carousel",
-      "niche": "entertainment",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-17T06:12:26+00:00",
-      "likes": 256,
-      "comments": 0,
-      "engagement": 256,
       "velocity_per_hr": null
     },
     {
@@ -6064,91 +3642,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DgzyFjRI9lD/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "New crush, ex ka text, situationship, family drama, office ka scene- everything comes out at the table.\n\nBut one thing never changes - the spot.\n\nAlfresco was the OG spot for all the trauma dumping. And now 1331 Social is here with the same energy. Same homely feeling, same corn…",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-11T12:59:30+00:00",
-      "likes": 222,
-      "comments": 0,
-      "engagement": 222,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4PdhPoW0l/",
-      "account": "courtyardgroupbaroda",
-      "caption": "GOAT is here. Greatest Of All Time Commercial Spaces unveiled, Courtyard Avalon. Finest Business Spaces to change the horizon of Vadodara’s Commercial Real Estate.\nVisit now\n#courtyardgroup #courtyardavalon",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#courtyardavalon",
-        "#courtyardgroup"
-      ],
-      "posted_at": "2026-12-13T06:34:17+00:00",
-      "likes": 217,
-      "comments": 0,
-      "engagement": 217,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9nq5iyUqw/",
-      "account": "vadodara_click",
-      "caption": "વડોદરા શહેરમાં શિયાળાએ હવે પોતાનું અસલી સ્વરૂપ બતાવવાનું શરૂ કર્યું છે. શહેરમાં આજે ચાલુ વર્ષની અત્યાર સુધીની સૌથી વધુ ઠંડી નોંધાઈ છે. હવામાન વિભાગના આંકડા મુજબ, વડોદરાનું લઘુત્તમ તાપમાન ઘટીને 12.4 ડિગ્રી સેલ્સિયસ નોંધાયું છે. ઉત્તર ભારત તરફથી આવી રહેલા ઠંડા અને સૂકા પવનોને કારણ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews",
-        "#winterseason"
-      ],
-      "posted_at": "2026-12-15T08:39:41+00:00",
-      "likes": 203,
-      "comments": 0,
-      "engagement": 203,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-UjlJyJ4z/",
-      "account": "vadodara_click",
-      "caption": "વાઘોડિયાના સિપોર ટીંબી ગામમાં રહેતા જ્ઞાનેશ્વર રમણ મહંત આજે પોતાની બાઈક લઈને ખેતરે જઈ રહ્યા હતા. દરમિયાન વડોદરા-વાઘોડિયા રોડ પર હનુમાનપુરા નવા હાઈવે ખાતે આવેલી ખાનગી કોલેજ પાસે સામેથી આવતી અન્ય એક બાઈક સાથે તેમની બાઈક ધડાકાભેર અથડાઈ હતી. અકસ્માત એટલો ગંભીર હતો કે મહંત જ્ઞાનેશ્વર…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews",
-        "#waghodia"
-      ],
-      "posted_at": "2026-12-15T15:11:54+00:00",
-      "likes": 188,
-      "comments": 4,
-      "engagement": 192,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg90oFATqfv/",
-      "account": "scroll.vadodara",
-      "caption": "Baroda, something beautiful is coming your way! ✨\n\nDiscover exquisite designs, stunning collections and everything special for your wedding celebrations at KARRA Wedding Exhibition.\n\n18 & 19 December\nHotel Taj Vivanta, Baroda\n\nCome, explore and make your wedding shopping truly m…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-15T10:34:10+00:00",
-      "likes": 189,
-      "comments": 0,
-      "engagement": 189,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhNdYasSu23/",
       "account": "vadodara_click",
       "caption": "વડોદરાના વાઘોડિયા તાલુકામાં શાળાએ જતી સગીર વયની બે વિદ્યાર્થીનીઓના અપહરણની ચોંકાવનારી ઘટના સામે આવી છે. જોકે, વાઘોડિયા પોલીસે આ મામલે ત્વરિત કાર્યવાહી હાથ ધરીને ગણતરીના કલાકોમાં જ બંને આરોપી યુવાનોને ઝડપી પાડી જેલના સળિયા પાછળ ધકેલી દીધા છે. આ બનાવને પગલે સમગ્ર પંથકમાં ભારે ચકચા…",
@@ -6166,20 +3659,6 @@
       "likes": 186,
       "comments": 2,
       "engagement": 188,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dfy203ohIfL/",
-      "account": "gazracafe",
-      "caption": "Aditi Surana — Mumbai-based talented artist, coach and storyteller invites you to  pause, reflect and perhaps see yourself, and the people around you, a little differently.\n\nIf you ever felt that ‘अलग is not गलत’ then you know we need to really talk about it. \nThis isn’t just a…",
-      "media_type": "photo",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-11-16T07:50:08+00:00",
-      "likes": 173,
-      "comments": 7,
-      "engagement": 180,
       "velocity_per_hr": null
     },
     {
@@ -6208,54 +3687,6 @@
       "likes": 158,
       "comments": 0,
       "engagement": 158,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC61LLCDf_/",
-      "account": "ourvadodara",
-      "caption": "ડેટા પાસવર્ડ વગર જ ખુલી ગયા? \n\nહેકિંગ નહીં, પણ એક નાનકડી ભૂલથી સેલેરી અને ડોક્યુમેન્ટ્સ જોખમમાં? શું તમારો ડેટા પણ લીક થયો? ફરી એકવાર ડિજિટલ સુરક્ષા સામે મોટો પ્રશ્નાર્થ ઊભો કર્યો છે. જાણો અંગત ડેટા લીક વિષે ourcitymedia.in પર.",
-      "media_type": "carousel",
-      "niche": "shopping_retail",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-17T10:03:15+00:00",
-      "likes": 129,
-      "comments": 0,
-      "engagement": 129,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC-CWIBRS9/",
-      "account": "ourvadodara",
-      "caption": "Sayajibaug Zoo Visit Inspires IIPA Professor to Quit Non-Veg!\n\nAn IIPA delegation of 15 senior Central Government officials visited Vadodara’s Sayajibaug Zoo and appreciated the care given to birds at the Bird Aviary. Interestingly, Professor Charu Malhotra announced her decisio…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T10:20:27+00:00",
-      "likes": 122,
-      "comments": 0,
-      "engagement": 122,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4rEdiIRhx/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Four roads. Endless possibilities. 🏗️✨\nExplore prime corner commercial spaces—shops, showrooms, and offices—crafted to put your venture right where growth happens in Vadodara.\n.\n.\n.\n.\n#courtyardgroup #LaunchHighlights #courtyardavalon #commercialspaces #courtyardgroupvadodara",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "english",
-      "hashtags": [
-        "#commercialspaces",
-        "#courtyardavalon",
-        "#courtyardgroup",
-        "#courtyardgroupvadodara",
-        "#launchhighlights"
-      ],
-      "posted_at": "2026-12-13T10:33:57+00:00",
-      "likes": 119,
-      "comments": 1,
-      "engagement": 120,
       "velocity_per_hr": null
     },
     {
@@ -6293,46 +3724,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/Dg2IjYRoWWv/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@k.y.m_manjalpur_na_vighnaharta 🫠🥹❤️‍🩹\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mu…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-12T10:53:06+00:00",
-      "likes": 101,
-      "comments": 0,
-      "engagement": 101,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4yGfdI4g6/",
-      "account": "vadodara_chintamani_views",
-      "caption": "@jbssm_cha_chintamani 🥹❤️🌺\n\nFollow @vadodara_chintamani_views \n\n#VadodaraGanpati #VadodaraGaneshUtsav #Baroda #BarodaDiaries #VadodaraPhotography\n\n[Ganpati, Ganesh Utsav, Ganesh Utsav 2026, Ganpati Bappa Morya, Vadodara Ganpati Festival, Ganesh Chaturthi, Vadodara, Mumbai vibes,…",
-      "media_type": "photo",
-      "niche": "events",
-      "language": "english",
-      "hashtags": [
-        "#baroda",
-        "#barodadiaries",
-        "#vadodaraganeshutsav",
-        "#vadodaraganpati",
-        "#vadodaraphotography"
-      ],
-      "posted_at": "2026-12-13T11:34:38+00:00",
-      "likes": 89,
-      "comments": 1,
-      "engagement": 90,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhKqXaco21v/",
       "account": "vadodara_chintamani_views",
       "caption": "@vadodaranamaharaja.official  We have our Maharaja 🚩🥹🙌🏻 \n\n#vadodaranamaharaja #VadodaraGanpati\n#explorepage #vadodara #manmohanyuvakmandal",
@@ -6350,39 +3741,6 @@
       "likes": 84,
       "comments": 0,
       "engagement": 84,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Df7GBMADlsN/",
-      "account": "gazracafe",
-      "caption": "Yeh table kuch khaas logon ke naam tha 🙌🏻\n\nGazra ke mehmaan, Gazra ka khaana🥰\n\n#gazracafe #vadodara #fyp #foodies",
-      "media_type": "carousel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#foodies",
-        "#fyp",
-        "#gazracafe",
-        "#vadodara"
-      ],
-      "posted_at": "2026-11-19T12:35:13+00:00",
-      "likes": 81,
-      "comments": 1,
-      "engagement": 82,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhATk-ykWrQ/",
-      "account": "ourvadodara",
-      "caption": "Congress Holds Press Conference on Delimitation Bill in Vadodara!\n\nCongress is organising a special press conference in Vadodara on the Delimitation Bill, led by Dr. Onika Mehrotra, National Spokesperson of the All India Congress Committee. Vadodara City Congress President Rutvi…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-16T09:42:54+00:00",
-      "likes": 78,
-      "comments": 0,
-      "engagement": 78,
       "velocity_per_hr": null
     },
     {
@@ -6406,154 +3764,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/DhCquTpIz6X/",
-      "account": "ourvadodara",
-      "caption": "ઔદ્યોગિક ક્રાંતિનો મહાકુંભ! દહેજ ઇન્ડસ્ટ્રિયલ એક્સ્પો 2026નો ભવ્ય પ્રારંભ!\n\nવડોદરા નજીક ભરૂચ જિલ્લાના દાહેજ GIDC ખાતે દહેજ ઇન્ડસ્ટ્રિયલ એક્સ્પોની શરૂઆત થઇ છે,ગુજરાતના આ સૌથી મોટા ઔદ્યોગિક શોમાં 30 હજાર ચો.મી. જગ્યામાં યોજાયો છે જ્યાં 525થી વધુ પ્રદર્શકો અને 10,000+થી વધુ અદ્યતન…",
-      "media_type": "reel",
-      "niche": "events",
-      "language": "mixed",
-      "hashtags": [],
-      "posted_at": "2026-12-17T07:47:12+00:00",
-      "likes": 72,
-      "comments": 0,
-      "engagement": 72,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhALMTEy4dH/",
-      "account": "vadodara_click",
-      "caption": "પાણીગેટ વિસ્તારમાં ભાજપના નેતાના બંધ મકાનમાં થયેલી ઘરફોડ ચોરીનો પોલીસે ભેદ ઉકેલી આરોપી રાજેન્દ્ર જાદવની ધરપકડ કરી છે. આરોપીને બાપોદ વિસ્તારની રત્નકુંજ સોસાયટીમાંથી ઝડપી પાડવામાં આવ્યો હતો. તપાસ દરમિયાન આરોપીએ દેવું ચૂકવવા માટે ચોરી કરી હોવાનું સામે આવ્યું છે. \n.\n.\n#vadodara #vad…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#panigate",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-16T08:28:33+00:00",
-      "likes": 71,
-      "comments": 0,
-      "engagement": 71,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgcJm27x5iT/",
-      "account": "leocorgym",
-      "caption": "DISCIPLINE matters! 🔥 \n=============== 💪\nVisit us📍Leocor Gym, Opp New York Bakery, Besides Lakshmi Narayan Lawn & Resort, Sunpharma Rd - Vadodara.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#leocorgym #gymmembership #FitnessJourney #transform #yearend",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#fitnessjourney",
-        "#gymmembership",
-        "#leocorgym",
-        "#transform",
-        "#yearend"
-      ],
-      "posted_at": "2026-12-02T08:43:08+00:00",
-      "likes": 65,
-      "comments": 0,
-      "engagement": 65,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgpY6ShRJSI/",
-      "account": "styloriastudio",
-      "caption": "A little trim, a big transformation. Experience the art of perfect hairstyling at Styloria. ✂️✨”\n\n#StyloriaStudio #HaircutGoals #HairTransformation #LuxurySalon #VadodaraSalon",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#haircutgoals",
-        "#hairtransformation",
-        "#luxurysalon",
-        "#styloriastudio",
-        "#vadodarasalon"
-      ],
-      "posted_at": "2026-12-07T12:07:57+00:00",
-      "likes": 63,
-      "comments": 1,
-      "engagement": 64,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2SSmzoKxo/",
-      "account": "vadodara_chintamani_views",
-      "caption": "નશો કહો કે શોખ!🥺😔\n\nFollow @vadodara_chintamani_views \n\n#vadodara #uttrayan #viralreels #vadodarauttrayan #explorepage",
-      "media_type": "reel",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [
-        "#explorepage",
-        "#uttrayan",
-        "#vadodara",
-        "#vadodarauttrayan",
-        "#viralreels"
-      ],
-      "posted_at": "2026-12-12T12:20:31+00:00",
-      "likes": 61,
-      "comments": 2,
-      "engagement": 63,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAVV4mCBaq/",
-      "account": "ourvadodara",
-      "caption": "આ રસ્તો 50 ટકા સમય ઘટાડશે...!\n\nગુજરાત સરકાર એક એવો એક્સપ્રેસવે બનાવવા જઈ રહી છે જેનાથી 9 જિલ્લા વચ્ચેનું અંતર 50 ટકા ઘટશે! કેટલો લાંબો અને કેટલા ખર્ચે બનશે આ મેગા એક્સપ્રેસવે? શું આ પ્રોજેક્ટ ગુજરાતની કનેક્ટિવિટીનું ચિત્ર બદલી નાખશે? જુવો આ કરાઉઝલમાં...",
-      "media_type": "carousel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [],
-      "posted_at": "2026-12-16T09:57:11+00:00",
-      "likes": 63,
-      "comments": 0,
-      "engagement": 63,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgkWhpshdsM/",
-      "account": "leocorgym",
-      "caption": "It’s you vs. you always. Stay disciplined. Trust the process. Keep showing up for yourself. \n=============== 💪\nVisit us📍Leocor Gym, Opp New York Bakery, Besides Lakshmi Narayan Lawn & Resort, Sunpharma Rd - Vadodara.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#leocorgym #gymmembership #FitnessJourney…",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#fitnessjourney",
-        "#gymmembership",
-        "#leocorgym",
-        "#transform",
-        "#winterarc"
-      ],
-      "posted_at": "2026-12-05T13:11:00+00:00",
-      "likes": 56,
-      "comments": 1,
-      "engagement": 57,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dgw_1sJqvlN/",
-      "account": "foodiesinourvadodara",
-      "caption": "A little gossip, a lot of winter flavours and a whole Matla full of goodness! 🤭🌾\n\nVadodara, it's time to celebrate winter the Gujarati way!\n\nFEAST IN THE FIELD is happening at Kesar Lawns on 12th & 13th December!\n\nHere's what's cooking:\n🫕 Make your own Matla Undhiyu – or simply…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [
-        "#feastinthefield",
-        "#kesarlawns",
-        "#matlaundhiyu",
-        "#ponkseason",
-        "#vadodaraevents"
-      ],
-      "posted_at": "2026-12-10T11:01:56+00:00",
-      "likes": 51,
-      "comments": 6,
-      "engagement": 57,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhPncIjSVBw/",
       "account": "vadodara_click",
       "caption": "વડોદરા :  સલૂન વિવાદ કેસમાં રશ્મી કુંદ્રાની BMW મળી, આરોપી હજુ પણ લાપતા!\nવડોદરાના સલૂન વિવાદ કેસમાં રશ્મી કુંદ્રાની BMW કાર કલ્પ પવિત્ર કોમ્પ્લેક્સના બેઝમેન્ટમાંથી મળી આવી છે. લેમન કાફે સામેની ગલીમાં આવેલા કોમ્પ્લેક્સમાંથી મળેલી આ કારનો ગુનાના સમયે ઉપયોગ થયો હોવાની માહિતી છે. રશ…",
@@ -6571,66 +3781,6 @@
       "likes": 52,
       "comments": 1,
       "engagement": 53,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg-bZ5hyIbL/",
-      "account": "vadodara_click",
-      "caption": "વડોદરામાં ઘરફોડ ચોરીના વધતા બનાવો વચ્ચે ક્રાઇમ બ્રાન્ચે સિલ્કીગર ગેંગના ત્રણ આરોપીઓને ઝડપી પાડીને 12 ઘરફોડ ચોરીના ગુનાઓનો ભેદ ઉકેલ્યો છે. પોલીસ તપાસમાં સામે આવ્યું છે કે, ગેંગના સભ્યો અગાઉ ગુજરાતનાં અલગ-અલગ શહેરોમાં ચોરીના 66 જેટલા ગુનાઓમાં પકડાઈ ચૂક્યા હતા. ગુજસીટોકના ગંભીર ગુન…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#akota",
-        "#gujarat",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-15T16:11:44+00:00",
-      "likes": 49,
-      "comments": 0,
-      "engagement": 49,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhBF8lFSgfS/",
-      "account": "vadodara_click",
-      "caption": "વડોદરા બ્રેકિંગ: ઉત્તરાયણ પહેલાં ચાઈનીઝ દોરી સામે પોલીસનો સપાટો!\nJP પોલીસે તાંદલજાના રેહાન મુનાફ શેખની 32 પ્રતિબંધિત ચાઈનીઝ દોરીની ફીરકી સાથે ધરપકડ કરી. જપ્ત દોરીની કિંમત ₹9 હજારથી વધુ હોવાનું સામે આવ્યું.\n.\n.\n#vadodara #vadodaracity #vadodaranews #gujarat #tandalja",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#gujarat",
-        "#tandalja",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-16T17:01:58+00:00",
-      "likes": 46,
-      "comments": 0,
-      "engagement": 46,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC8Sfwy6iK/",
-      "account": "vadodara_click",
-      "caption": "વડોદરામાં સલૂનમાં થયેલી મારામારીના મામલે પોલીસે કાર્યવાહી કરી છે. શહેરના સ્ટાઇલોરયા સલૂનની સંચાલિકા રશ્મિ કુન્દ્રા સહિત તેના બે બોડીગાર્ડની ધરપકડ કરવામાં આવી છે. સલૂન સંચાલક દંપતી સાથે મારામારી કરવા અને લાફા મારવાના આરોપસર અકોટા પોલીસે આ ત્રણેય સામે કાર્યવાહી હાથ ધરી છે. આ ઘટના…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#akota",
-        "#gendacircle",
-        "#vadodara",
-        "#vadodaracity",
-        "#vadodaranews"
-      ],
-      "posted_at": "2026-12-17T10:16:31+00:00",
-      "likes": 42,
-      "comments": 1,
-      "engagement": 43,
       "velocity_per_hr": null
     },
     {
@@ -6672,24 +3822,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/Dg7MXxahrUq/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના કરજણ હાઇવે પર દા*રૂની હેરાફેરીનો પર્દાફાશ થયો છે. સાપા ગામની સીમમાંથી પોલીસે બાતમીના આધારે એક ઓઇલ ટેન્કર અટકાવી તેની તપાસ હાથ ધરી હતી.\nતપાસ દરમિયાન ટેન્કરના ખાનામાંથી વિદેશી દા*રૂની 354 પેટીઓ મળી આવી હતી, જેમાં કુલ 15,240 બોટલો હતી. પોલીસે દા*રૂ સહિત કુલ ₹55,39,856નો મુ…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-14T13:30:03+00:00",
-      "likes": 39,
-      "comments": 0,
-      "engagement": 39,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhPejwxSzCm/",
       "account": "vadodara_click",
       "caption": "વડોદરાના અકોટા વિસ્તારમાં સલૂનમાં ઘૂસીને યુવક અને યુવતી પર હુમલો કરવાના કેસમાં મુખ્ય આરોપી રશ્મિ કુંદ્રાની BMW કાર મળી આવી છે. રશ્મિ કુંદ્રાના લેમન કાફે સામેની ગલીમાં આવેલા કલ્પ પવિત્ર કોમ્પ્લેક્ષના બેઝમેન્ટમાંથી પોલીસે આ કાર શોધી કાઢી છે. ગુનાના સમયે આ કારનો ઉપયોગ કરવામાં આવ્યો…",
@@ -6707,44 +3839,6 @@
       "likes": 37,
       "comments": 0,
       "engagement": 37,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgzxXpglhj2/",
-      "account": "courtyardgroupbaroda",
-      "caption": "Get ready for the Grand Launch of Courtyard Avalon — the G.O.A.T. (Greatest Of All Time) \nCommercial Spaces of Vadodara! 🏢💼 Strategically located on an iconic 4-road corner, this is where thriving businesses belong.\n.\n.\n.\nGrand Launch: 13 December\nCourtyard Avalon ⭐\n📍Gotri , Vad…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#commercialproperty",
-        "#courtyardavalon",
-        "#courtyardgroupvadodara",
-        "#grandlaunch",
-        "#vadodararealestate"
-      ],
-      "posted_at": "2026-12-11T12:52:16+00:00",
-      "likes": 36,
-      "comments": 0,
-      "engagement": 36,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg4PoBaBoK7/",
-      "account": "trending.in.vadodara",
-      "caption": "An evening filled with pride, applause and inspiration! Phoenix Institute celebrated the remarkable achievements of over 820 students at Vijay Utsav 2026 in Vadodara.\n\n#PhoenixInstitute #820Achievers #TrendingInVadodara\n\n\\[Vadodara News, Phoenix Institute, Vijay Utsav Vadodara,…",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "english",
-      "hashtags": [
-        "#820achievers",
-        "#phoenixinstitute",
-        "#trendinginvadodara"
-      ],
-      "posted_at": "2026-12-13T06:33:43+00:00",
-      "likes": 33,
-      "comments": 0,
-      "engagement": 33,
       "velocity_per_hr": null
     },
     {
@@ -6768,122 +3862,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/Dg62zrZhQ4m/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના કારેલીબાગ વિસ્તારમાં તિજોરીનું લોક રિપેર કરવાના બહાને સોનાના દાગીના ચોરી કરવાની ઘટના સામે આવી હતી. LCB ઝોન-4ની ટીમે બાતમીના આધારે દાહોદના સુનીલસિંગ સિક્લીગરને ઝડપી પાડ્યો છે. પોલીસે તેની પાસેથી ચોરાયેલા તમામ સોનાના દાગીના કબજે કર્યા છે અને કાયદેસરની કાર્યવાહી હાથ ધરી છે…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-14T06:54:13+00:00",
-      "likes": 27,
-      "comments": 0,
-      "engagement": 27,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgfVtFIkxJl/",
-      "account": "leocorgym",
-      "caption": "“Cold weather, warm muscles, stronger you. Make every winter workout count.” ❄️💪\n=============== 💪\nVisit us📍Leocor Gym, Opp New York Bakery, Besides Lakshmi Narayan Lawn & Resort, Sunpharma Rd - Vadodara.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#leocorgym #gymmembership #FitnessJourney #transform #…",
-      "media_type": "photo",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#fitnessjourney",
-        "#gymmembership",
-        "#leocorgym",
-        "#transform",
-        "#winterarc"
-      ],
-      "posted_at": "2026-12-03T14:25:26+00:00",
-      "likes": 22,
-      "comments": 5,
-      "engagement": 27,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg2SySSSRyw/",
-      "account": "styloriastudio",
-      "caption": "Your nails deserve a luxury makeover! 🎀💅\n\n#styloria #styloriabeautysalon #vadodarasalon #styloriastudio #fyp",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#fyp",
-        "#styloria",
-        "#styloriabeautysalon",
-        "#styloriastudio",
-        "#vadodarasalon"
-      ],
-      "posted_at": "2026-12-12T12:24:09+00:00",
-      "likes": 26,
-      "comments": 0,
-      "engagement": 26,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DguimAUyr50/",
-      "account": "styloriastudio",
-      "caption": "POV: Self-care hits differently when you’re a Styloria member. 💆‍♀️✨\n\nBecause at Styloria, luxury isn’t just a service, it’s an experience! 🤍\n\n#StyloriaStudio #LuxurySalon #SelfCare #PamperYourself #kerastase",
-      "media_type": "reel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#kerastase",
-        "#luxurysalon",
-        "#pamperyourself",
-        "#selfcare",
-        "#styloriastudio"
-      ],
-      "posted_at": "2026-12-09T12:08:28+00:00",
-      "likes": 26,
-      "comments": 0,
-      "engagement": 26,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgxQ87MEUqX/",
-      "account": "styloriastudio",
-      "caption": "Check Christmas theme 💅🎅🏻\n\n#nails #styloria #christmas #foryou #explore",
-      "media_type": "carousel",
-      "niche": "fashion_beauty",
-      "language": "english",
-      "hashtags": [
-        "#christmas",
-        "#explore",
-        "#foryou",
-        "#nails",
-        "#styloria"
-      ],
-      "posted_at": "2026-12-10T13:30:13+00:00",
-      "likes": 26,
-      "comments": 0,
-      "engagement": 26,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg41IKChabX/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરાના હરણી-સમા લિન્ક રોડ વિસ્તારમાં રહેતા પીયૂષ ચૂડાસમા સાથે ઓનલાઇન છેતરપિંડીની ઘટના બની છે. ગત 10 નવેમ્બરે મોબાઇલ અપડેટ થયા બાદ તેમના બેંક ખાતામાંથી અજાણ્યા શખ્સે રૂ. 65 હજાર ઉપાડી લીધા હતા. કોઈ ટ્રાન્ઝેક્શન ન કરવા છતાં ખાતામાંથી રકમ ગાયબ થતાં યુવકે સાયબર ક્રાઈમ સેલ અને પોલી…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-13T12:01:03+00:00",
-      "likes": 25,
-      "comments": 0,
-      "engagement": 25,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhNP7qGJr7T/",
       "account": "vadodara_sanskari_nagari",
       "caption": "Your dream home deserves more space, more comfort and more possibilities! ✨\n\nIntroducing Courtyard Platinum – Extra Large 3 BHK Apartments at Bhayli, T.P. 3, Vadodara.\n\n🏡 SBA: 2,536 sq. ft. onwards\n💰 Starting at ₹95 Lakhs*\n\nExperience spacious living with a touch of luxury.\n\n📞 E…",
@@ -6904,24 +3882,6 @@
       "velocity_per_hr": null
     },
     {
-      "url": "https://www.instagram.com/p/Dg5AE-ghlDF/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરા મહાનગરપાલિકા દ્વારા પાણીના વિવિધ સોર્સ ઇન્ટરલિંકિંગ ફેઝ-2 અંતર્ગત તરસાલી ટાંકી ખાતે નળિકા જોડાણની કામગીરી હાથ ધરવામાં આવશે. આ કામગીરીને કારણે તરસાલી ટાંકીના કમાન્ડ વિસ્તારમાં 14 ડિસેમ્બર, 2025ના રોજ સાંજે અને 15 ડિસેમ્બર, 2025ના રોજ સવારે પાણી વિતરણ બંધ રહેશે. ઉપરાંત, 15…",
-      "media_type": "photo",
-      "niche": "other",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-13T13:36:49+00:00",
-      "likes": 23,
-      "comments": 0,
-      "engagement": 23,
-      "velocity_per_hr": null
-    },
-    {
       "url": "https://www.instagram.com/p/DhPgh1Hh4Y-/",
       "account": "trending.in.vadodara",
       "caption": "વડોદરાના તાંદળજા વિસ્તારમાં પોલીસે બાતમીના આધારે દરોડો પાડીને ₹37 લાખની કિંમતનું 370 ગ્રામ એમ્બરગ્રીસ એટલે કે વ્હેલ માછલીની ઉલટીનો જથ્થો ઝડપી પાડ્યો છે. આ મામલે દાહોદના બે શખ્સોની ધરપકડ કરવામાં આવી છે.\nજેપી રોડ પોલીસે બંને આરોપીઓને ઝડપી લીધા બાદ વધુ તપાસ માટે સમગ્ર મામલો વન વિભા…",
@@ -6937,228 +3897,6 @@
       "likes": 20,
       "comments": 0,
       "engagement": 20,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgaAbF9DUMH/",
-      "account": "leocorgym",
-      "caption": "December is not the finish line, it’s your head start! 💪End the year stronger, push your limits and build the best version of yourself. Don’t wait for January to begin your fitness journey. Join Leocor Gym!🔥\n=============== 💪\nVisit us📍Leocor Gym, Opp New York Bakery, Besides Lak…",
-      "media_type": "photo",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#decemberfitness",
-        "#finishstrong",
-        "#fitnessmotivation",
-        "#leocor",
-        "#noexcuses",
-        "#stayfit",
-        "#winterworkout"
-      ],
-      "posted_at": "2026-12-01T12:43:16+00:00",
-      "likes": 19,
-      "comments": 0,
-      "engagement": 19,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgeueTFCo0v/",
-      "account": "leocorgym",
-      "caption": "Let’s TRAIN at LEOCOR. 🔥 \n=============== 💪\nVisit us📍Leocor Gym, Opp New York Bakery, Besides Lakshmi Narayan Lawn & Resort, Sunpharma Rd - Vadodara.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#leocorgym #gymmembership #FitnessJourney #transform #winterarc",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#fitnessjourney",
-        "#gymmembership",
-        "#leocorgym",
-        "#transform",
-        "#winterarc"
-      ],
-      "posted_at": "2026-12-03T08:43:57+00:00",
-      "likes": 17,
-      "comments": 0,
-      "engagement": 17,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DghJdkwiIRx/",
-      "account": "leocorgym",
-      "caption": "Dancing away the stress, one beat at a time. A little sweat, a lot of rhythm, and endless happy vibes. 🔥 \n\nJoin our Zumba Sessions at Leocor. \nMon to Sat - 6-7 pm \nEnroll Now! \n\n#leocor #zumba #zumbafitness® #zumbacommunity #zumbaclass",
-      "media_type": "reel",
-      "niche": "fitness_health",
-      "language": "english",
-      "hashtags": [
-        "#leocor",
-        "#zumba",
-        "#zumbaclass",
-        "#zumbacommunity",
-        "#zumbafitness®"
-      ],
-      "posted_at": "2026-12-04T07:19:11+00:00",
-      "likes": 16,
-      "comments": 0,
-      "engagement": 16,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dgm8k74qyW4/",
-      "account": "styloriastudio",
-      "caption": "Glow begins with a little self-care! ✨\n\n#styloria #skin #vadodara #foryou #explore",
-      "media_type": "photo",
-      "niche": "other",
-      "language": "english",
-      "hashtags": [
-        "#explore",
-        "#foryou",
-        "#skin",
-        "#styloria",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-06T13:20:59+00:00",
-      "likes": 15,
-      "comments": 0,
-      "engagement": 15,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC9O6QSnwK/",
-      "account": "vadodara_click",
-      "caption": "વડોદરામાં સ્ટાઇલોરયા સલૂનની સંચાલિકા રશ્મિ કુન્દ્રા સહિત બે બોડીગાર્ડની ધરપકડ. સલૂન સંચાલક દંપતી સાથે મારામારી અને લાફા મારવાના આરોપમાં અકોટા પોલીસે કાર્યવાહી કરી.\n#akota #vadodara #vadodarapolice #vadodaranews #gujarat",
-      "media_type": "reel",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#akota",
-        "#gujarat",
-        "#vadodara",
-        "#vadodaranews",
-        "#vadodarapolice"
-      ],
-      "posted_at": "2026-12-17T10:25:29+00:00",
-      "likes": 15,
-      "comments": 0,
-      "engagement": 15,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC93Q2iK6H/",
-      "account": "ourvadodara",
-      "caption": "Vadodara, let's manifest together ✨\n\nWhether it's travelling or settling down to abroad, earning more, personal growth, reading more or ticking off your bucket list, it's time to put your goals on paper!\n\nIntroducing VISION BOARD 2027, a fun, guided vision board workshop, where…",
-      "media_type": "carousel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-17T10:29:45+00:00",
-      "likes": 12,
-      "comments": 0,
-      "engagement": 12,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhC9z6DJJ5B/",
-      "account": "vadodara_sanskari_nagari",
-      "caption": "🎉👑 લગન પ્રસંગ sesion સ્પેશિયલ મેગા સેલ 👑🎉\n\n  વડોદરા શહેરમાં રાજસ્થાની દરબારી પરિધાનનો ભવ્ય new Stock  Sale! ✨\n\n📅 19 ડિસેમ્બર to 24 ડિસેમ્બર 2026 (માત્ર 6 દિવસ) 🕙 સમય: સવારે 10:00 થી રાત્રે 9:00\n\n🔥 ધમાકેદાર ઓફર્સ 🔥\n\nવિન્ટેજ દુપટ્ટા માત્ર *1000 માં 3 પીસ*\n\n👗 દરબારી પાટોડા સાડી – મ…",
-      "media_type": "reel",
-      "niche": "shopping_retail",
-      "language": "mixed",
-      "hashtags": [
-        "#anjar",
-        "#bhuj",
-        "#kutch",
-        "#mandvi",
-        "#mundra"
-      ],
-      "posted_at": "2026-12-17T10:31:33+00:00",
-      "likes": 1,
-      "comments": 0,
-      "engagement": 1,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/Dg9g-45h8g8/",
-      "account": "trending.in.vadodara",
-      "caption": "વડોદરામાં શિયાળાએ ભારે જમાવટ કરી છે. આજે વહેલી સવારે શહેરનું લઘુત્તમ તાપમાન 12.4 ડિગ્રી નોંધાયું હતું, જેના કારણે આ સિઝનનો સૌથી ઠંડો દિવસ અનુભવાયો હતો.\nઉત્તર તરફથી ફૂંકાઈ રહેલા ઠંડા પવનોના કારણે શહેરમાં કડકડતી ઠંડીનો અનુભવ થઈ રહ્યો છે. વહેલી સવારે મોર્નિંગ વોક માટે નીકળેલા લોકો…",
-      "media_type": "photo",
-      "niche": "local_news",
-      "language": "gujarati",
-      "hashtags": [
-        "#baroda",
-        "#vadodara",
-        "#vadodaracity"
-      ],
-      "posted_at": "2026-12-15T07:41:14+00:00",
-      "likes": null,
-      "comments": 0,
-      "engagement": null,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgnPY9gImVM/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "@guunjband turned 1331 Social into one giant Bollywood sing-along. 🎤\n\nWhat a night And Vadodara made it special ✨\n\n1000+ people, one crowd, one Bollywood jamming night. That energy was unreal.\n\nSocial is here with the same vibe & energy as Alfresco , and the next one is going to…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-06T16:19:47+00:00",
-      "likes": null,
-      "comments": 7,
-      "engagement": null,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DgxNgOnIyDv/",
-      "account": "1331_thirteenthirtyone",
-      "caption": "It’s beginning to look a lot like Christmas... 🎄\n\nHot chocolate in hand, bonfire on, fairy lights everywhere - Winter at 1331 Social just hits different.\n\nAnd PS - Christmas decor is coming soon to 1331 Social. Like, really soon.\n\nJust wait till you see what we’re doing next.\n\nT…",
-      "media_type": "reel",
-      "niche": "food",
-      "language": "english",
-      "hashtags": [],
-      "posted_at": "2026-12-10T13:02:33+00:00",
-      "likes": null,
-      "comments": 1,
-      "engagement": null,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhAOXhOSamk/",
-      "account": "ourvadodara",
-      "caption": "A remarkable beginning to something extraordinary⚡️\nThank you for making the Stallion 72 Experience House launch a grand success🔥\n\n🏡 Experience House Launch Offer\n₹1.95Cr❌ → ₹1.80Cr Only✅\n\n📍: New Alkapuri, Vadodara.\n📞: +91 89805 51118\n\n T&C apply.\n\n#anantabusinesscorp #dhananire…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#dhananirealty",
-        "#limitlessproductions",
-        "#stallion72",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-16T08:57:32+00:00",
-      "likes": null,
-      "comments": 1,
-      "engagement": null,
-      "velocity_per_hr": null
-    },
-    {
-      "url": "https://www.instagram.com/p/DhFeAQESYmK/",
-      "account": "propertiesinourvadodara",
-      "caption": "Ananta Splendour is where every detail is designed around the way you love to live💫\n\n📍: Near 75 Mtr Ring Road, Bhayli, Vadodara\n📞: +91 81407 81116\n\n T&C apply.\n\n#anantabusinesscorp #patelprocessing #splendour #vadodara #limitlessproductions \n\nPR/GJ/VADODARA/VADODARA/Vadodara Mun…",
-      "media_type": "reel",
-      "niche": "real_estate",
-      "language": "english",
-      "hashtags": [
-        "#anantabusinesscorp",
-        "#limitlessproductions",
-        "#patelprocessing",
-        "#splendour",
-        "#vadodara"
-      ],
-      "posted_at": "2026-12-18T09:51:05+00:00",
-      "likes": null,
-      "comments": 1,
-      "engagement": null,
       "velocity_per_hr": null
     },
     {
@@ -7221,27 +3959,27 @@
     }
   ],
   "meta": {
-    "posts_total": 234,
-    "posts_scored": 108,
-    "posts_unscored": 126,
+    "posts_total": 59,
+    "posts_scored": 28,
+    "posts_unscored": 31,
     "unscored_reasons": {
-      "insufficient history": 122,
-      "missing metrics": 4
+      "insufficient history": 29,
+      "missing metrics": 2
     },
     "posts_untagged": 0,
     "runs": {
       "collect": {
-        "runs": 7,
-        "ok": 3,
-        "error": 4,
-        "requests": 11,
-        "last_finished_at": "2026-12-17T07:58:58.037583+00:00"
+        "runs": 0,
+        "ok": 0,
+        "error": 0,
+        "requests": 0,
+        "last_finished_at": null
       },
       "poll": {
-        "runs": 11,
-        "ok": 7,
-        "error": 4,
-        "requests": 21,
+        "runs": 5,
+        "ok": 3,
+        "error": 2,
+        "requests": 9,
         "last_finished_at": "2026-12-22T10:16:30.760417+00:00"
       }
     }
