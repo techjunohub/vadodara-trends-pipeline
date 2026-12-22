@@ -1,0 +1,17 @@
+# Curated Instagram handles per location, for `trend.py collect|poll --source accounts_apify --location <key>`.
+# Handles without '@'. Order matters: --max-accounts takes the first N.
+# Pruned 2026-12-17 to local Vadodara city/business/news pages (13 x 4 posts/day fits Apify's $5/month free tier).
+vadodara:
+  - ourvadodara
+  - scroll.vadodara
+  - foodiesinourvadodara
+  - vadodara_click
+  - trending.in.vadodara
+  - courtyardgroupbaroda
+  - propertiesinourvadodara
+  - vadodara_sanskari_nagari
+  - gazracafe
+  - vadodara_chintamani_views
+  - 1331_thirteenthirtyone
+  - leocorgym
+  - styloriastudio

@@ -1,0 +1,7 @@
+.env
+.venv/
+data/*
+!data/trend.db
+!data/report.json
+__pycache__/
+logs/

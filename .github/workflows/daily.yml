@@ -1,0 +1,58 @@
+name: Daily poll
+
+on:
+  schedule:
+    - cron: '30 3 * * *' # 09:00 IST
+  workflow_dispatch: # manual run; daily_poll.sh still pays for at most one successful poll per IST day
+
+permissions:
+  contents: write # commit the database back to this repo
+
+concurrency:
+  group: daily-poll # two runs at once would pay twice and fight over the database
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Kolkata # daily_poll.sh's "today" and "past 09:00" are local time
+    steps:
+      # Everything that can fail for free comes before the paid poll.
+      - name: Check secrets are set
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: '[ -n "$APIFY_TOKEN" ] || { echo "::error::Secret APIFY_TOKEN is not set"; exit 1; }'
+
+      - uses: actions/checkout@v7
+        with:
+          ref: main # a re-run must start from the newest database, not the one from its original commit
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Poll, tag and report
+        id: poll
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          PY: python
+        run: scripts/daily_poll.sh
+
+      # Runs even if the poll failed: a failed run is part of the history, and paid posts must be kept.
+      # This repo is public and the dashboard reads data/report.json from it, so run errors are left out of the report.
+      - name: Save the database and report
+        if: ${{ !cancelled() && steps.poll.outcome != 'skipped' }}
+        run: |
+          # If stripping fails, keep the last committed report rather than lose the database save below.
+          { jq 'del(.coverage.gaps[].error)' data/report.json > report.tmp && mv report.tmp data/report.json; } ||
+            { echo "::warning::Couldn't strip report errors; keeping the last committed report"; git checkout -- data/report.json; }
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trend.db data/report.json
+          git diff --cached --quiet || git commit -m "Daily data $(date +%F)"
+          git pull --rebase
+          git push
