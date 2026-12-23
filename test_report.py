@@ -11,7 +11,7 @@ NOW = datetime(2026, 12, 14, 12, 0, tzinfo=timezone.utc)
 ACCOUNTS = {"acct_" + c for c in ("FAST", "SLOW", "ONE", "HIDDEN", "OLD")} | {"ourvadodara"}
 GU = "  અલકાપુરીમાં નવું કાફે ☕ #vadodara\n"
 TOP_KEYS = {"schema_version", "source", "location", "generated_at", "last_saved_at", "period", "coverage", "categories",
-            "languages", "formats", "rising", "top_posts", "posts", "meta", "summary", "history"}
+            "languages", "formats", "rising", "top_posts", "posts", "meta", "summary", "history", "niche_period"}
 POST_KEYS = {"rank", "shortcode", "url", "account", "caption", "media_type", "niche", "language",
              "velocity_per_hr", "engagement", "likes", "comments", "snapshot_count", "posted_at"}
 
@@ -145,6 +145,21 @@ class ReportTest(unittest.TestCase):
         self.assertNotIn("FOUR", [p["url"].split("/")[-2] for p in r["posts"]])  # outside the window: not listed or counted
         self.assertEqual(r["meta"]["posts_total"], 4)
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM snapshots WHERE shortcode IN ('FOUR', 'OLD')").fetchone()[0], 4)  # nothing deleted
+
+    def test_niche_period_covers_thirty_days_by_date_posted(self):
+        def add(code, posted, seen, acct="acct_FAST"):
+            self.conn.execute("INSERT INTO posts (shortcode, source, account, posted_at, first_seen) VALUES (?,'x',?,?,?)", (code, acct, posted, seen))
+            self.conn.execute("INSERT INTO tags VALUES (?,'food','english',0.9,'m','t')", (code,))
+        add("BACKFILL", at(days=29), at(hours=1))
+        add("ANCIENT", at(days=31), at(hours=1))   # first seen today, but posted before the period
+        add("UNLISTED", at(days=2), at(days=2), "dropped_handle")
+        n = report.build(self.conn, top=10, now=NOW, accounts=ACCOUNTS)["niche_period"]
+        self.assertEqual((n["days"], n["from"], n["to"]), (30, at(days=30), NOW.isoformat()))
+        codes = {p["url"].split("/")[-2] for p in n["posts"]}
+        self.assertEqual(codes, {"FAST", "SLOW", "ONE", "HIDDEN", "OLD", "BACKFILL"})
+        food = next(c for c in n["categories"] if c["name"] == "food")
+        self.assertEqual((food["posts"], food["engagement_posts"], food["engagement_avg"]), (4, 3, 375.0))  # BACKFILL has no counts
+        self.assertEqual(food["posts"], sum(p["niche"] == "food" for p in n["posts"]))
 
     def test_top_limit_and_written_file_round_trips(self):
         self.assertEqual(len(report.build(self.conn, top=1, now=NOW, accounts=ACCOUNTS)["top_posts"]), 1)

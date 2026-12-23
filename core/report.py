@@ -13,6 +13,9 @@ Doc keys (TREND_OPTIONS.md "Report format") are kept as-is; extra keys are addit
   languages, hashtags lowercased and unique as in history.hashtags, velocity_per_hr null
   until a post has two readings, sorted by velocity then likes + comments (unknown last). Captions are cut to CAPTION_MAX
   characters to keep the file small; top_posts keeps them whole.
+- niche_period = the niche breakdown over posts made in the last NICHE_DAYS days, with those posts listed as in posts: the
+  report window is too short for most niches to have enough posts for an average. Days before history.from hold only each
+  account's last few posts, so its averages can be read but its counts over time can't.
 - engagement_avg = mean likes+comments per post over the engagement_posts whose counts are both known (no follower rate:
   followers aren't collected). null when none are known.
 - history = posts by IST day posted, up to HISTORY_DAYS, never before every listed account was being collected: earlier
@@ -32,6 +35,7 @@ from sources.accounts_apify import load_accounts
 SCHEMA_VERSION = 1
 WINDOW_DAYS = 3  # what the dashboard lists and breaks down; velocity still uses every stored reading
 HISTORY_DAYS = 56
+NICHE_DAYS = 30
 NICHE_TOP = 5
 IST = timezone(timedelta(hours=5, minutes=30))
 DEFAULT_TOP = 20
@@ -142,22 +146,35 @@ def location_name(key):
         return ((yaml.safe_load(f) or {}).get(key) or {}).get("name", key)
 
 
+def load_posts(conn, accounts, column, since, scores):
+    """{shortcode: post} for the listed accounts' posts whose first_seen or posted_at is at or after since, with latest counts."""
+    posts = {r["shortcode"]: dict(r) for r in conn.execute(
+        "SELECT p.shortcode, p.source, p.account, p.caption, p.hashtags, p.media_type, p.posted_at, t.niche, t.language "
+        f"FROM posts p LEFT JOIN tags t USING (shortcode) WHERE p.{column} >= ? "
+        f"AND p.account IN ({','.join('?' * len(accounts))})", (since, *accounts))}
+    for code, p in posts.items():
+        s = scores.get(code) or {}
+        p["likes"], p["comments"] = s.get("likes"), s.get("comments")
+        p["engagement"] = engagement(p["likes"], p["comments"])
+    return posts
+
+
+def niche_period(conn, accounts, scores, now):
+    since = (now - timedelta(days=NICHE_DAYS)).isoformat()
+    posts = load_posts(conn, accounts, "posted_at", since, scores)
+    return {"from": since, "to": now.isoformat(), "days": NICHE_DAYS,
+            "categories": breakdown(posts.values(), "niche"), "posts": window_posts(posts, scores)}
+
+
 def build(conn=None, top=DEFAULT_TOP, location="vadodara", now=None, accounts=None):
     """accounts: handles to report on; default = the location's list in config/accounts.yaml."""
     conn = conn or db.connect()
     now = now or datetime.now(timezone.utc)
     since = (now - timedelta(days=WINDOW_DAYS)).isoformat()
     accounts = list(accounts if accounts is not None else load_accounts(location))
-    posts = {r["shortcode"]: dict(r) for r in conn.execute(
-        "SELECT p.shortcode, p.source, p.account, p.caption, p.hashtags, p.media_type, p.posted_at, t.niche, t.language "
-        "FROM posts p LEFT JOIN tags t USING (shortcode) WHERE p.first_seen >= ? "
-        f"AND p.account IN ({','.join('?' * len(accounts))})", (since, *accounts))}
     all_scores = {r["shortcode"]: r for r in scoring.ranked(conn)}
+    posts = load_posts(conn, accounts, "first_seen", since, all_scores)
     scores = {c: r for c, r in all_scores.items() if c in posts}
-    for code, p in posts.items():
-        s = scores.get(code) or {}
-        p["likes"], p["comments"] = s.get("likes"), s.get("comments")
-        p["engagement"] = engagement(p["likes"], p["comments"])
 
     scored = [r for r in scores.values() if r["velocity"] is not None]
     scored.sort(key=lambda r: -r["velocity"])
@@ -189,6 +206,7 @@ def build(conn=None, top=DEFAULT_TOP, location="vadodara", now=None, accounts=No
         "categories": breakdown(posts.values(), "niche"),
         "languages": breakdown(posts.values(), "language"),
         "formats": breakdown(posts.values(), "media_type"),
+        "niche_period": niche_period(conn, accounts, all_scores, now),
         "history": history(conn, accounts, all_scores, now),
         "rising": [],
         "top_posts": top_posts,
